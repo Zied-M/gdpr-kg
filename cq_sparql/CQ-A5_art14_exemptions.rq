@@ -1,0 +1,12 @@
+# CQ-A5: Under what conditions is a controller exempt from the Article 14 duties, and which obligations does each of the four 14(5) exceptions defeat?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+PREFIX ex:     <https://w3id.org/gdprkg/data#>
+SELECT ?exception ?ground ?defeatedObligation
+WHERE {
+  ?exception a gdprkg:Exception ;
+             gdprkg:groundedIn ?ground .
+  ?para gdprkg:hasPoint ?ground .
+  ex:art14 gdprkg:hasParagraph ?para .
+  ?defeatedObligation gdprkg:hasException ?exception .
+}
+ORDER BY ?ground ?defeatedObligation

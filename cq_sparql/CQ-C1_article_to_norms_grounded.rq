@@ -1,0 +1,9 @@
+# CQ-C1: For a given article, what norms does it generate and what is each grounded in?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+SELECT ?norm ?provision ?normType
+WHERE {
+  ?norm gdprkg:groundedIn ?provision ;
+        a ?normType .
+  FILTER(?normType IN (gdprkg:Obligation, gdprkg:Condition, gdprkg:Exception))
+}
+ORDER BY ?provision ?norm

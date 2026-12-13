@@ -1,0 +1,10 @@
+# CQ-C7: For any obligation, is the time it must be performed represented in a queryable way?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+SELECT ?obligation ?temporalCondition (STR(?clabel) AS ?trigger)
+WHERE {
+  ?obligation a gdprkg:Obligation ;
+              gdprkg:appliesIf ?temporalCondition .
+  ?temporalCondition rdfs:label ?clabel .
+  FILTER( CONTAINS(STR(?clabel),"at the time") || CONTAINS(STR(?clabel),"prior to") )
+}
+ORDER BY ?temporalCondition ?obligation

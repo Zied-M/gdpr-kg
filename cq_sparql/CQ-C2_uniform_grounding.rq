@@ -1,0 +1,8 @@
+# CQ-C2: Can every normatively-defined node be traced by a grounding relation to the provision that establishes it?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?ungrounded_node
+WHERE {
+  ?ungrounded_node a gdprkg:GroundedConcept .
+  FILTER NOT EXISTS { ?ungrounded_node gdprkg:groundedIn ?provision }
+}

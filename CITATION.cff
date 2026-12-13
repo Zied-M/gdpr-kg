@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it as below."
+title: "Beyond GDPR as Text: Linking Provisions for Compliance Evidence (artifact)"
+type: software
+authors:
+  - family-names: Mathlouthi
+    given-names: Zied
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/Zied-M/gdpr-kg"
+keywords:
+  - GDPR
+  - knowledge graph
+  - OWL
+  - SHACL
+  - compliance
+  - large language models

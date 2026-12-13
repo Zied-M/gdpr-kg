@@ -1,0 +1,220 @@
+{
+  "article": 14,
+  "char_length": 4540,
+  "sha256": "ccaf24b06a96f5ed2830c7cec646fbbf002da9b1ae1012d9dc7e0e68a221dbc6",
+  "source_id": "cellar",
+  "source_url": "http://publications.europa.eu/resource/celex/32016R0679",
+  "title": "Information to be provided where personal data have not been obtained from the data subject",
+  "units": [
+    {
+      "char_end": 1034,
+      "char_start": 0,
+      "kind": "paragraph",
+      "label": "Article 14(1)",
+      "unit_id": "art14-p1"
+    },
+    {
+      "char_end": 146,
+      "char_start": 0,
+      "kind": "subparagraph",
+      "label": "Article 14(1), subparagraph 1",
+      "unit_id": "art14-p1-sub1"
+    },
+    {
+      "char_end": 264,
+      "char_start": 147,
+      "kind": "point",
+      "label": "Article 14(1)(a)",
+      "unit_id": "art14-p1-a"
+    },
+    {
+      "char_end": 338,
+      "char_start": 265,
+      "kind": "point",
+      "label": "Article 14(1)(b)",
+      "unit_id": "art14-p1-b"
+    },
+    {
+      "char_end": 461,
+      "char_start": 339,
+      "kind": "point",
+      "label": "Article 14(1)(c)",
+      "unit_id": "art14-p1-c"
+    },
+    {
+      "char_end": 508,
+      "char_start": 462,
+      "kind": "point",
+      "label": "Article 14(1)(d)",
+      "unit_id": "art14-p1-d"
+    },
+    {
+      "char_end": 585,
+      "char_start": 509,
+      "kind": "point",
+      "label": "Article 14(1)(e)",
+      "unit_id": "art14-p1-e"
+    },
+    {
+      "char_end": 1034,
+      "char_start": 586,
+      "kind": "point",
+      "label": "Article 14(1)(f)",
+      "unit_id": "art14-p1-f"
+    },
+    {
+      "char_end": 2475,
+      "char_start": 1035,
+      "kind": "paragraph",
+      "label": "Article 14(2)",
+      "unit_id": "art14-p2"
+    },
+    {
+      "char_end": 1257,
+      "char_start": 1035,
+      "kind": "subparagraph",
+      "label": "Article 14(2), subparagraph 1",
+      "unit_id": "art14-p2-sub1"
+    },
+    {
+      "char_end": 1388,
+      "char_start": 1258,
+      "kind": "point",
+      "label": "Article 14(2)(a)",
+      "unit_id": "art14-p2-a"
+    },
+    {
+      "char_end": 1524,
+      "char_start": 1389,
+      "kind": "point",
+      "label": "Article 14(2)(b)",
+      "unit_id": "art14-p2-b"
+    },
+    {
+      "char_end": 1769,
+      "char_start": 1525,
+      "kind": "point",
+      "label": "Article 14(2)(c)",
+      "unit_id": "art14-p2-c"
+    },
+    {
+      "char_end": 2005,
+      "char_start": 1770,
+      "kind": "point",
+      "label": "Article 14(2)(d)",
+      "unit_id": "art14-p2-d"
+    },
+    {
+      "char_end": 2070,
+      "char_start": 2006,
+      "kind": "point",
+      "label": "Article 14(2)(e)",
+      "unit_id": "art14-p2-e"
+    },
+    {
+      "char_end": 2190,
+      "char_start": 2071,
+      "kind": "point",
+      "label": "Article 14(2)(f)",
+      "unit_id": "art14-p2-f"
+    },
+    {
+      "char_end": 2475,
+      "char_start": 2191,
+      "kind": "point",
+      "label": "Article 14(2)(g)",
+      "unit_id": "art14-p2-g"
+    },
+    {
+      "char_end": 3018,
+      "char_start": 2476,
+      "kind": "paragraph",
+      "label": "Article 14(3)",
+      "unit_id": "art14-p3"
+    },
+    {
+      "char_end": 2558,
+      "char_start": 2476,
+      "kind": "subparagraph",
+      "label": "Article 14(3), subparagraph 1",
+      "unit_id": "art14-p3-sub1"
+    },
+    {
+      "char_end": 2746,
+      "char_start": 2559,
+      "kind": "point",
+      "label": "Article 14(3)(a)",
+      "unit_id": "art14-p3-a"
+    },
+    {
+      "char_end": 2905,
+      "char_start": 2747,
+      "kind": "point",
+      "label": "Article 14(3)(b)",
+      "unit_id": "art14-p3-b"
+    },
+    {
+      "char_end": 3018,
+      "char_start": 2906,
+      "kind": "point",
+      "label": "Article 14(3)(c)",
+      "unit_id": "art14-p3-c"
+    },
+    {
+      "char_end": 3351,
+      "char_start": 3019,
+      "kind": "subparagraph",
+      "label": "Article 14(4), subparagraph 1",
+      "unit_id": "art14-p4-sub1"
+    },
+    {
+      "char_end": 3351,
+      "char_start": 3019,
+      "kind": "paragraph",
+      "label": "Article 14(4)",
+      "unit_id": "art14-p4"
+    },
+    {
+      "char_end": 4540,
+      "char_start": 3352,
+      "kind": "paragraph",
+      "label": "Article 14(5)",
+      "unit_id": "art14-p5"
+    },
+    {
+      "char_end": 3410,
+      "char_start": 3352,
+      "kind": "subparagraph",
+      "label": "Article 14(5), subparagraph 1",
+      "unit_id": "art14-p5-sub1"
+    },
+    {
+      "char_end": 3460,
+      "char_start": 3411,
+      "kind": "point",
+      "label": "Article 14(5)(a)",
+      "unit_id": "art14-p5-a"
+    },
+    {
+      "char_end": 4143,
+      "char_start": 3461,
+      "kind": "point",
+      "label": "Article 14(5)(b)",
+      "unit_id": "art14-p5-b"
+    },
+    {
+      "char_end": 4353,
+      "char_start": 4144,
+      "kind": "point",
+      "label": "Article 14(5)(c)",
+      "unit_id": "art14-p5-c"
+    },
+    {
+      "char_end": 4540,
+      "char_start": 4354,
+      "kind": "point",
+      "label": "Article 14(5)(d)",
+      "unit_id": "art14-p5-d"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# CQ-A6: When the 'impossible or disproportionate effort' exemption applies, what obligation remains in force?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+PREFIX ex:     <https://w3id.org/gdprkg/data#>
+SELECT ?exemptionGround ?sharedProvision ?remainingObligation
+WHERE {
+  ?exemptionGround a gdprkg:Exception ;
+                   gdprkg:groundedIn ?sharedProvision .
+  ?remainingObligation a gdprkg:Obligation ;
+                       gdprkg:groundedIn ?sharedProvision .
+  ex:art14-p5 gdprkg:hasPoint ?sharedProvision .
+}
+ORDER BY ?sharedProvision ?remainingObligation

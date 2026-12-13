@@ -1,0 +1,8 @@
+# CQ-C3: For any obligation, which actor bears it?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+SELECT ?obligation ?bearer
+WHERE {
+  ?obligation a gdprkg:Obligation ;
+              gdprkg:imposesObligationOn ?bearer .
+}
+ORDER BY ?obligation

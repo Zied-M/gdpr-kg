@@ -1,0 +1,136 @@
+{
+  "article": 46,
+  "char_length": 2574,
+  "sha256": "85e6308650a35e4969eed48fee60aeba9e509bc66533dcaf9fd443116522fe46",
+  "source_id": "cellar",
+  "source_url": "http://publications.europa.eu/resource/celex/32016R0679",
+  "title": "Transfers subject to appropriate safeguards",
+  "units": [
+    {
+      "char_end": 352,
+      "char_start": 0,
+      "kind": "subparagraph",
+      "label": "Article 46(1), subparagraph 1",
+      "unit_id": "art46-p1-sub1"
+    },
+    {
+      "char_end": 352,
+      "char_start": 0,
+      "kind": "paragraph",
+      "label": "Article 46(1)",
+      "unit_id": "art46-p1"
+    },
+    {
+      "char_end": 1451,
+      "char_start": 353,
+      "kind": "paragraph",
+      "label": "Article 46(2)",
+      "unit_id": "art46-p2"
+    },
+    {
+      "char_end": 509,
+      "char_start": 353,
+      "kind": "subparagraph",
+      "label": "Article 46(2), subparagraph 1",
+      "unit_id": "art46-p2-sub1"
+    },
+    {
+      "char_end": 596,
+      "char_start": 510,
+      "kind": "point",
+      "label": "Article 46(2)(a)",
+      "unit_id": "art46-p2-a"
+    },
+    {
+      "char_end": 655,
+      "char_start": 597,
+      "kind": "point",
+      "label": "Article 46(2)(b)",
+      "unit_id": "art46-p2-b"
+    },
+    {
+      "char_end": 793,
+      "char_start": 656,
+      "kind": "point",
+      "label": "Article 46(2)(c)",
+      "unit_id": "art46-p2-c"
+    },
+    {
+      "char_end": 964,
+      "char_start": 794,
+      "kind": "point",
+      "label": "Article 46(2)(d)",
+      "unit_id": "art46-p2-d"
+    },
+    {
+      "char_end": 1205,
+      "char_start": 965,
+      "kind": "point",
+      "label": "Article 46(2)(e)",
+      "unit_id": "art46-p2-e"
+    },
+    {
+      "char_end": 1451,
+      "char_start": 1206,
+      "kind": "point",
+      "label": "Article 46(2)(f)",
+      "unit_id": "art46-p2-f"
+    },
+    {
+      "char_end": 1968,
+      "char_start": 1452,
+      "kind": "paragraph",
+      "label": "Article 46(3)",
+      "unit_id": "art46-p3"
+    },
+    {
+      "char_end": 1624,
+      "char_start": 1452,
+      "kind": "subparagraph",
+      "label": "Article 46(3), subparagraph 1",
+      "unit_id": "art46-p3-sub1"
+    },
+    {
+      "char_end": 1807,
+      "char_start": 1625,
+      "kind": "point",
+      "label": "Article 46(3)(a)",
+      "unit_id": "art46-p3-a"
+    },
+    {
+      "char_end": 1968,
+      "char_start": 1808,
+      "kind": "point",
+      "label": "Article 46(3)(b)",
+      "unit_id": "art46-p3-b"
+    },
+    {
+      "char_end": 2118,
+      "char_start": 1969,
+      "kind": "subparagraph",
+      "label": "Article 46(4), subparagraph 1",
+      "unit_id": "art46-p4-sub1"
+    },
+    {
+      "char_end": 2118,
+      "char_start": 1969,
+      "kind": "paragraph",
+      "label": "Article 46(4)",
+      "unit_id": "art46-p4"
+    },
+    {
+      "char_end": 2574,
+      "char_start": 2119,
+      "kind": "subparagraph",
+      "label": "Article 46(5), subparagraph 1",
+      "unit_id": "art46-p5-sub1"
+    },
+    {
+      "char_end": 2574,
+      "char_start": 2119,
+      "kind": "paragraph",
+      "label": "Article 46(5)",
+      "unit_id": "art46-p5"
+    }
+  ]
+}

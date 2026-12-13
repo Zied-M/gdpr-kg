@@ -1,0 +1,11 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/gdprkg/certify-art13-art6>
+    a owl:Ontology ;
+    rdfs:label "Reasoner loader: GDPR-KG TBox + Art-13 + Art-6 + Art-12 + Art-14 + Art-46 (imports only; not a source of truth)"@en ;
+    owl:imports <https://w3id.org/gdprkg/data/art13> ,
+                <https://w3id.org/gdprkg/data/art6> ,
+                <https://w3id.org/gdprkg/data/art12> ,
+                <https://w3id.org/gdprkg/data/art14> ,
+                <https://w3id.org/gdprkg/data/art46> .

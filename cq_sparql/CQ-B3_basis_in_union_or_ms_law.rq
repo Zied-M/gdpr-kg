@@ -1,0 +1,11 @@
+# CQ-B3: Which lawful bases require a basis in Union or Member State law?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+PREFIX ex:     <https://w3id.org/gdprkg/data#>
+SELECT ?basis ?extLaw
+WHERE {
+  ?basis a gdprkg:LegalBasis ;
+         gdprkg:appliesIf ?condition .
+  ?condition gdprkg:groundedIn ex:art6-p3 ;
+             gdprkg:referencesProvision ?extLaw .
+}
+ORDER BY ?basis

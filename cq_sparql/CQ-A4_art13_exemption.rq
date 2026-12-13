@@ -1,0 +1,9 @@
+# CQ-A4: Under what circumstances do the Article 13 duties not apply, and to which obligations does the exemption attach?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+SELECT ?exception ?provision (COUNT(?obligation) AS ?attached_obligations)
+WHERE {
+  ?exception a gdprkg:Exception ;
+             gdprkg:groundedIn ?provision .
+  ?obligation gdprkg:hasException ?exception .
+}
+GROUP BY ?exception ?provision

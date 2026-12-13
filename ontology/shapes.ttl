@@ -1,0 +1,153 @@
+@prefix gdprkg:  <https://w3id.org/gdprkg#> .
+@prefix gdprsh:  <https://w3id.org/gdprkg/shapes#> .
+@prefix dpv:     <https://w3id.org/dpv#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/gdprkg/shapes>
+    a owl:Ontology ;
+    rdfs:label "GDPR Knowledge Graph: SHACL shapes"@en ;
+    owl:versionInfo "0.1.0" ;
+    rdfs:comment """SHACL shapes for the GDPR knowledge graph. Enforces the presence and cardinality invariants the OWL TBox leaves open: uniform grounding, provenance, review status, bearer integrity, the PROV record/activity/agent structure, and the out-of-scope placeholder boundary."""@en ;
+    rdfs:seeAlso <https://w3id.org/gdprkg> ,
+                 <https://www.w3.org/TR/shacl/> .
+
+gdprsh:GroundedConceptShape
+    a sh:NodeShape ;
+    sh:targetClass gdprkg:GroundedConcept ;
+    rdfs:comment """Uniform grounding. Every gdprkg:GroundedConcept (every normative unit, LegalBasis and Consent) must carry at least one gdprkg:groundedIn edge to a gdprkg:LegalProvision. Supports CQ-C1 and CQ-C2."""@en ;
+    sh:property [
+        sh:path gdprkg:groundedIn ;
+        sh:minCount 1 ;
+        sh:class gdprkg:LegalProvision ;
+        sh:message "GroundedConcept must have >=1 gdprkg:groundedIn to a gdprkg:LegalProvision (uniform-grounding invariant; CQ-C2)." ;
+    ] .
+
+gdprsh:ProvenanceRequiredShape
+    a sh:NodeShape ;
+    sh:targetClass gdprkg:PrimaryNormativeUnit ;
+    rdfs:comment """Provenance required on primary normative units. Every gdprkg:PrimaryNormativeUnit must link via gdprkg:hasProvenance to at least one gdprkg:ProvenanceRecord. Condition and Exception inherit provenance from their parent unit. Supports CQ-C6."""@en ;
+    sh:property [
+        sh:path gdprkg:hasProvenance ;
+        sh:minCount 1 ;
+        sh:class gdprkg:ProvenanceRecord ;
+        sh:message "Primary normative unit (Obligation/Right/LegalBasis/Consent) must have >=1 gdprkg:hasProvenance to a gdprkg:ProvenanceRecord (CQ-C6)." ;
+    ] .
+
+gdprsh:ReviewStatusShape
+    a sh:NodeShape ;
+    sh:targetClass gdprkg:PrimaryNormativeUnit ;
+    rdfs:comment """Review status required on primary normative units. Every gdprkg:PrimaryNormativeUnit must carry exactly one gdprkg:reviewStatus from draft / in_review / approved / rejected / superseded. Condition and Exception inherit the review status of their parent unit. Supports CQ-C6."""@en ;
+    sh:property [
+        sh:path gdprkg:reviewStatus ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:in ( "draft" "in_review" "approved" "rejected" "superseded" ) ;
+        sh:message "reviewStatus must be present exactly once on a primary normative unit (Obligation/Right/LegalBasis/Consent) and be one of draft/in_review/approved/rejected/superseded (CQ-C6)." ;
+    ] .
+
+gdprsh:ObligationBearerShape
+    a sh:NodeShape ;
+    sh:targetClass gdprkg:Obligation ;
+    rdfs:comment """Bearer integrity. Every gdprkg:Obligation must be imposed on at least one Actor via gdprkg:imposesObligationOn. Supports CQ-C3."""@en ;
+    sh:property [
+        sh:path gdprkg:imposesObligationOn ;
+        sh:minCount 1 ;
+        sh:class gdprkg:Actor ;
+        sh:message "Obligation must have >=1 gdprkg:imposesObligationOn to an Actor (bearer integrity; CQ-C3)." ;
+    ] .
+
+gdprsh:RightHolderShape
+    a sh:NodeShape ;
+    sh:targetClass gdprkg:Right ;
+    rdfs:comment """INVARIANT: HOLDER INTEGRITY. Every gdprkg:Right (including
+gdprkg:ReferencedDataSubjectRight, which is rdfs:subClassOf Right) must grant itself to at least one
+Actor via gdprkg:grantsRightTo. Supports CQ-C3. [w3c2017shacl]"""@en ;
+    sh:property [
+        sh:path gdprkg:grantsRightTo ;
+        sh:minCount 1 ;
+        sh:class gdprkg:Actor ;
+        sh:message "Right must have >=1 gdprkg:grantsRightTo to an Actor (holder integrity; CQ-C3)." ;
+    ] .
+
+gdprsh:NoRightObligationConflationShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf gdprkg:imposesObligationOn ;
+    rdfs:comment """INVARIANT (advisory): TWO-NODE RIGHT/OBLIGATION MODEL. A single node must not act as
+both a right-bearer and an obligation-bearer (right and correlative obligation are SEPARATE nodes,
+Hohfeldian correlativity). Warning-level so it never blocks the legitimate Art 7(3) pattern where one
+Point grounds both a Right node and an Obligation node. Supports CQ-B8. [w3c2017shacl]"""@en ;
+    sh:property [
+        sh:path gdprkg:grantsRightTo ;
+        sh:maxCount 0 ;
+        sh:severity sh:Warning ;
+        sh:message "Node bears BOTH imposesObligationOn and grantsRightTo: likely right/obligation conflation; use two separate nodes grounded in the same Point (Art 7(3) two-node model; CQ-B8)." ;
+    ] .
+
+gdprsh:ProvenanceRecordShape
+    a sh:NodeShape ;
+    sh:targetClass gdprkg:ProvenanceRecord ;
+    rdfs:comment """Provenance structure. A gdprkg:ProvenanceRecord must be prov:wasGeneratedBy at least one gdprkg:MappingReviewActivity and prov:wasAttributedTo at least one prov:Agent. Supports CQ-C6."""@en ;
+    sh:property [
+        sh:path prov:wasGeneratedBy ;
+        sh:minCount 1 ;
+        sh:class gdprkg:MappingReviewActivity ;
+        sh:message "ProvenanceRecord must be prov:wasGeneratedBy >=1 gdprkg:MappingReviewActivity (PROV triangle; CQ-C6)." ;
+    ] ;
+    sh:property [
+        sh:path prov:wasAttributedTo ;
+        sh:minCount 1 ;
+        sh:class prov:Agent ;
+        sh:message "ProvenanceRecord must be prov:wasAttributedTo >=1 prov:Agent (PROV triangle; CQ-C6)." ;
+    ] .
+
+gdprsh:MappingReviewActivityShape
+    a sh:NodeShape ;
+    sh:targetClass gdprkg:MappingReviewActivity ;
+    rdfs:comment """Provenance structure. A gdprkg:MappingReviewActivity must be prov:wasAssociatedWith at least one prov:Agent. Supports CQ-C6."""@en ;
+    sh:property [
+        sh:path prov:wasAssociatedWith ;
+        sh:minCount 1 ;
+        sh:class prov:Agent ;
+        sh:message "MappingReviewActivity must be prov:wasAssociatedWith >=1 prov:Agent (PROV triangle; CQ-C6)." ;
+    ] .
+
+gdprsh:ReferencedProvisionStubShape
+    a sh:NodeShape ;
+    sh:targetClass gdprkg:ReferencedProvision ;
+    rdfs:comment """Out-of-scope placeholder. A gdprkg:ReferencedProvision must not be populated: nothing may be grounded in it and it carries no hasArticle, hasParagraph or hasPoint substructure. Keeps the modelling-scope boundary machine-checkable."""@en ;
+    sh:property [
+        sh:path [ sh:inversePath gdprkg:groundedIn ] ;
+        sh:maxCount 0 ;
+        sh:message "ReferencedProvision is a boundary stub and must not be the grounding target of any node (accidental out-of-scope population)." ;
+    ] ;
+    sh:property [
+        sh:path gdprkg:hasArticle ;
+        sh:maxCount 0 ;
+        sh:message "ReferencedProvision must not carry hasArticle substructure (out-of-scope stub)." ;
+    ] ;
+    sh:property [
+        sh:path gdprkg:hasParagraph ;
+        sh:maxCount 0 ;
+        sh:message "ReferencedProvision must not carry hasParagraph substructure (out-of-scope stub)." ;
+    ] ;
+    sh:property [
+        sh:path gdprkg:hasPoint ;
+        sh:maxCount 0 ;
+        sh:message "ReferencedProvision must not carry hasPoint substructure (out-of-scope stub)." ;
+    ] .
+
+gdprsh:DisclosableConceptRangeShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf gdprkg:disclosesConcept ;
+    rdfs:comment """Disclosable-concept range. Every value of gdprkg:disclosesConcept must be a gdprkg:DisclosableConcept, validating the range the TBox declares only inferentially. Supports CQ-C5."""@en ;
+    sh:property [
+        sh:path gdprkg:disclosesConcept ;
+        sh:class gdprkg:DisclosableConcept ;
+        sh:message "disclosesConcept must point to a gdprkg:DisclosableConcept (Purpose/RetentionPeriod/Safeguard/Recipient/Transfer/DataCategory/LegalBasis/Consent). CQ-C5." ;
+    ] .

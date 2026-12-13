@@ -1,0 +1,371 @@
+@prefix gdprkg:  <https://w3id.org/gdprkg#> .
+@prefix dpv:     <https://w3id.org/dpv#> .
+@prefix eugdpr:  <https://w3id.org/dpv/legal/eu/gdpr#> .
+@prefix gconsent: <https://w3id.org/GConsent#> .
+@prefix odrl:    <http://www.w3.org/ns/odrl/2/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix eli:     <http://data.europa.eu/eli/ontology#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix oa:      <http://www.w3.org/ns/oa#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/gdprkg>
+    a owl:Ontology ;
+    rdfs:label "GDPR Knowledge Graph: TBox"@en ;
+    owl:versionInfo "0.1.0" ;
+    dcterms:creator "Zied Mathlouthi" ;
+    rdfs:comment """OWL 2 DL TBox for a GDPR knowledge graph. Built under the NeOn methodology with competency questions as requirements. Scope-neutral schema: no article-specific classes. Reused vocabularies (GDPRtEXT, DPV / DPV-GDPR, GConsent, PROV-O, ELI) are referenced by alignment axioms only, not owl:imports, so the file loads offline. The base IRI https://w3id.org/gdprkg# is provisional."""@en ;
+    rdfs:seeAlso <https://w3id.org/dpv> ,
+                 <https://w3id.org/dpv/legal/eu/gdpr> ,
+                 <https://w3id.org/GConsent> ,
+                 <http://www.w3.org/ns/prov-o> ,
+                 <http://data.europa.eu/eli/ontology> .
+
+dpv:Purpose                       a owl:Class .
+dpv:PersonalData                  a owl:Class .
+dpv:Processing                    a owl:Class .
+dpv:Transfer                      a owl:Class .
+dpv:CrossBorderTransfer           a owl:Class .
+dpv:DataController                a owl:Class .
+dpv:DataProcessor                 a owl:Class .
+dpv:DataSubject                   a owl:Class .
+dpv:Recipient                     a owl:Class .
+dpv:ThirdParty                    a owl:Class .
+dpv:DataProtectionOfficer         a owl:Class .
+dpv:DataProtectionAuthority       a owl:Class .
+dpv:Representative                a owl:Class .
+dpv:TechnicalOrganisationalMeasure a owl:Class .
+dpv:DataSubjectRight              a owl:Class .
+dpv:StorageDuration               a owl:Class .
+dpv:Consent                       a owl:Class .
+dpv:Permission                    a owl:Class .
+dpv:hasDataSource                 a owl:ObjectProperty .
+dpv:hasOrganisationalMeasure      a owl:ObjectProperty .
+
+odrl:assignee                     a owl:ObjectProperty .
+
+dpv:LegalBasis                    a owl:Class .
+eugdpr:A6-1-a                     a owl:Class ; rdfs:subClassOf dpv:LegalBasis .
+eugdpr:A6-1-b                     a owl:Class ; rdfs:subClassOf dpv:LegalBasis .
+eugdpr:A6-1-c                     a owl:Class ; rdfs:subClassOf dpv:LegalBasis .
+eugdpr:A6-1-d                     a owl:Class ; rdfs:subClassOf dpv:LegalBasis .
+eugdpr:A6-1-e                     a owl:Class ; rdfs:subClassOf dpv:LegalBasis .
+eugdpr:A6-1-f                     a owl:Class ; rdfs:subClassOf dpv:LegalBasis .
+
+eugdpr:DataTransferTool           a owl:Class .
+
+gconsent:Consent                  a owl:Class .
+gconsent:ConsentStatus            a owl:Class .
+
+eli:LegalResource                 a owl:Class .
+eli:LegalResourceSubdivision      a owl:Class .
+
+prov:Entity                       a owl:Class .
+prov:Activity                     a owl:Class .
+prov:Agent                        a owl:Class .
+prov:wasGeneratedBy               a owl:ObjectProperty .
+prov:wasAttributedTo              a owl:ObjectProperty .
+prov:wasAssociatedWith            a owl:ObjectProperty .
+prov:wasDerivedFrom               a owl:ObjectProperty .
+
+dcterms:source                    a owl:ObjectProperty .
+dcterms:references                a owl:ObjectProperty .
+
+oa:start                          a owl:DatatypeProperty .
+oa:end                            a owl:DatatypeProperty .
+oa:TextPositionSelector           a owl:Class .
+
+gdprkg:LegalProvision a owl:Class ;
+    rdfs:label "Legal provision"@en ;
+    rdfs:subClassOf eli:LegalResourceSubdivision ;
+    rdfs:comment "A subdivision of a legal act (Article/Paragraph/Point). Grounding target."@en .
+
+gdprkg:Regulation a owl:Class ;
+    rdfs:label "Regulation"@en ;
+    rdfs:subClassOf eli:LegalResource ;
+    rdfs:comment "A regulation (e.g. GDPR). Aligned to ELI LegalResource [ (VERIFY) ELI ]."@en .
+
+gdprkg:Article   a owl:Class ; rdfs:label "Article"@en ;   rdfs:subClassOf gdprkg:LegalProvision .
+gdprkg:Paragraph a owl:Class ; rdfs:label "Paragraph"@en ; rdfs:subClassOf gdprkg:LegalProvision .
+gdprkg:Point     a owl:Class ; rdfs:label "Point"@en ;     rdfs:subClassOf gdprkg:LegalProvision .
+
+gdprkg:ReferencedProvision a owl:Class ;
+    rdfs:label "Referenced (not-modelled) provision"@en ;
+    rdfs:subClassOf eli:LegalResourceSubdivision ;
+    rdfs:comment "Stub type for provisions referenced by the pilot text but deliberately out of modelling scope (e.g. Art 9, 22, 44–49, 89). Marks the boundary; never populated in the pilot data."@en .
+
+[] a owl:AllDisjointClasses ;
+   owl:members ( gdprkg:Regulation gdprkg:Article gdprkg:Paragraph gdprkg:Point ) .
+
+gdprkg:GroundedConcept a owl:Class ;
+    rdfs:label "Grounded concept"@en ;
+    rdfs:comment "Any element that must carry a grounding relation to its source provision: all normative units, LegalBasis and Consent."@en .
+
+gdprkg:PrimaryNormativeUnit a owl:Class ;
+    rdfs:label "Primary normative unit"@en ;
+    rdfs:subClassOf gdprkg:GroundedConcept ;
+    rdfs:comment "Marker superclass for the normative units that carry their own provenance and review-status metadata: Obligation, Right, LegalBasis, Consent. Condition and Exception are grounded (GroundedConcept) but inherit provenance and review status from their parent unit, so they are not members of this class. Presence and cardinality are enforced by SHACL (ontology/shapes.ttl)."@en .
+
+gdprkg:NormativeElement a owl:Class ;
+    rdfs:label "Normative element"@en ;
+    rdfs:subClassOf gdprkg:GroundedConcept ;
+    rdfs:comment "A normative unit extracted from the text."@en .
+
+gdprkg:Obligation a owl:Class ; rdfs:label "Obligation"@en ;
+    rdfs:subClassOf gdprkg:NormativeElement , gdprkg:PrimaryNormativeUnit .
+gdprkg:Right      a owl:Class ; rdfs:label "Right"@en ;
+    rdfs:subClassOf gdprkg:NormativeElement , gdprkg:PrimaryNormativeUnit ;
+    rdfs:comment "A substantive right. Referenced data-subject rights align to dpv:DataSubjectRight (see gdprkg:ReferencedDataSubjectRight)."@en .
+
+gdprkg:Permission a owl:Class ; rdfs:label "Permission"@en ;
+    rdfs:subClassOf gdprkg:NormativeElement , gdprkg:PrimaryNormativeUnit ;
+    rdfs:seeAlso dpv:Permission ;
+    rdfs:comment """A discretionary power ('may ...') extracted from a legal Point or Paragraph: a norm whose addressee is permitted, but not required, to act (e.g. Art 12(5)(a) 'may charge a reasonable fee'). Not aligned to dpv:Permission by subclassing: dpv:Permission annotates a processing context, whereas this class types a norm extracted from a legal provision, grounded, provenanced and review-tracked; hence rdfs:seeAlso dpv:Permission only. The normative classes are mutually disjoint because they type text-extracted norm records, not deontic propositions: the entailment from obligation to permission is untouched."""@en .
+
+gdprkg:Condition  a owl:Class ; rdfs:label "Condition"@en ;  rdfs:subClassOf gdprkg:NormativeElement .
+gdprkg:Exception  a owl:Class ; rdfs:label "Exception"@en ;  rdfs:subClassOf gdprkg:NormativeElement .
+
+gdprkg:LegalEffect a owl:Class ;
+    rdfs:label "Legal effect"@en ;
+    rdfs:subClassOf gdprkg:NormativeElement ;
+    rdfs:comment "A legal-effect nuance (e.g. Art 7(2): a declaration is 'not binding'). Deliberately distinct from Exception so effects are not overloaded onto exceptions."@en .
+
+[] a owl:AllDisjointClasses ;
+   owl:members ( gdprkg:Obligation gdprkg:Right gdprkg:Permission gdprkg:Condition gdprkg:Exception gdprkg:LegalEffect ) .
+
+gdprkg:DisclosableConcept a owl:Class ;
+    rdfs:label "Disclosable concept"@en ;
+    rdfs:comment "Abstract grouping of the domain concepts an information/disclosure obligation may disclose (range of gdprkg:disclosesConcept). Members: Purpose, RetentionPeriod, Safeguard, Recipient, Transfer, DataCategory, LegalBasis, Consent. A single SHACL-validatable class in place of an owl:unionOf range. Cross-cutting: not part of any owl:AllDisjointClasses set."@en .
+
+gdprkg:TransferDestination a owl:Class ;
+    rdfs:label "Transfer destination"@en ;
+    rdfs:comment "The destination of a personal-data transfer: a third country, territory, or international organisation (Art 13(1)(f), Chapter V). Distinct from gdprkg:Recipient (an Actor), so a jurisdiction is not typed as an actor. Original design addition."@en .
+
+gdprkg:Actor a owl:Class ; rdfs:label "Actor"@en ;
+    rdfs:comment "Any party referenced by a norm. Specific roles are distinct subclasses."@en .
+
+gdprkg:Controller  a owl:Class ; rdfs:label "Controller"@en ;  rdfs:subClassOf gdprkg:Actor ;
+    owl:equivalentClass dpv:DataController .
+gdprkg:Processor   a owl:Class ; rdfs:label "Processor"@en ;   rdfs:subClassOf gdprkg:Actor ;
+    owl:equivalentClass dpv:DataProcessor .
+gdprkg:DataSubject a owl:Class ; rdfs:label "Data subject"@en ; rdfs:subClassOf gdprkg:Actor ;
+    owl:equivalentClass dpv:DataSubject .
+gdprkg:Recipient   a owl:Class ; rdfs:label "Recipient"@en ;
+    rdfs:subClassOf gdprkg:Actor , gdprkg:DisclosableConcept ;
+    owl:equivalentClass dpv:Recipient .
+gdprkg:ThirdParty  a owl:Class ; rdfs:label "Third party"@en ; rdfs:subClassOf gdprkg:Actor ;
+    owl:equivalentClass dpv:ThirdParty .
+
+gdprkg:Actor_DataProtectionOfficer a owl:Class ; rdfs:label "Data protection officer"@en ;
+    rdfs:subClassOf gdprkg:Actor ; owl:equivalentClass dpv:DataProtectionOfficer .
+gdprkg:Actor_ControllerRepresentative a owl:Class ; rdfs:label "Controller's representative"@en ;
+    rdfs:subClassOf gdprkg:Actor ; owl:equivalentClass dpv:Representative .
+gdprkg:Actor_SupervisoryAuthority a owl:Class ; rdfs:label "Supervisory authority"@en ;
+    rdfs:subClassOf gdprkg:Actor , dpv:DataProtectionAuthority ;
+    rdfs:comment "GDPR 'supervisory authority' (Art 51) is a term of art; modelled as rdfs:subClassOf dpv:DataProtectionAuthority (NOT equivalentClass, per review decision, no exact extensional identity asserted)."@en .
+gdprkg:Actor_PersonalDataSource a owl:Class ; rdfs:label "Personal-data source"@en ;
+    rdfs:subClassOf gdprkg:Actor ; rdfs:seeAlso dpv:hasDataSource ;
+    rdfs:comment "Build-new: the source from which data were obtained (Art 14(2)(f)). DPV has no matching actor role class; related to dpv:hasDataSource."@en .
+
+gdprkg:ProcessingActivity a owl:Class ; rdfs:label "Processing activity"@en ;
+    rdfs:subClassOf dpv:Processing ;
+    rdfs:comment "A processing activity/operation. Narrower than dpv:Processing → rdfs:subClassOf."@en .
+gdprkg:ProcessingAction a owl:Class ; rdfs:label "Processing action"@en ;
+    rdfs:subClassOf dpv:Processing .
+
+gdprkg:PersonalData a owl:Class ; rdfs:label "Personal data"@en ;
+    owl:equivalentClass dpv:PersonalData .
+gdprkg:DataCategory a owl:Class ; rdfs:label "Data category"@en ;
+    rdfs:subClassOf dpv:PersonalData , gdprkg:DisclosableConcept ;
+    rdfs:comment "A category/grouping of personal data. NB: dpv:PersonalDataCategory does NOT exist; the DPV category taxonomy is the separate dpv/pd extension (https://w3id.org/dpv/pd)."@en .
+
+gdprkg:Purpose a owl:Class ; rdfs:label "Purpose"@en ;
+    rdfs:subClassOf gdprkg:DisclosableConcept ;
+    owl:equivalentClass dpv:Purpose .
+
+gdprkg:LegalBasis a owl:Class ; rdfs:label "Legal basis"@en ;
+    rdfs:subClassOf gdprkg:GroundedConcept ;
+    rdfs:subClassOf gdprkg:PrimaryNormativeUnit ;
+    rdfs:subClassOf gdprkg:DisclosableConcept ;
+    rdfs:subClassOf dpv:LegalBasis ;
+    rdfs:comment "Lawful basis for processing. Groundable (uniform grounding invariant). Disclosable via gdprkg:disclosesConcept, so 13(1)(c) and Article 6 are reachable."@en .
+
+gdprkg:LegalBasisConsent a owl:Class ; rdfs:label "Legal basis: consent (Art 6(1)(a))"@en ;
+    rdfs:subClassOf gdprkg:LegalBasis ; owl:equivalentClass eugdpr:A6-1-a .
+gdprkg:LegalBasisContract a owl:Class ; rdfs:label "Legal basis: contract (Art 6(1)(b))"@en ;
+    rdfs:subClassOf gdprkg:LegalBasis ; owl:equivalentClass eugdpr:A6-1-b .
+gdprkg:LegalBasisLegalObligation a owl:Class ; rdfs:label "Legal basis: legal obligation (Art 6(1)(c))"@en ;
+    rdfs:subClassOf gdprkg:LegalBasis ; owl:equivalentClass eugdpr:A6-1-c .
+gdprkg:LegalBasisVitalInterests a owl:Class ; rdfs:label "Legal basis: vital interests (Art 6(1)(d))"@en ;
+    rdfs:subClassOf gdprkg:LegalBasis ; owl:equivalentClass eugdpr:A6-1-d .
+gdprkg:LegalBasisPublicInterest a owl:Class ; rdfs:label "Legal basis: public interest/official authority (Art 6(1)(e))"@en ;
+    rdfs:subClassOf gdprkg:LegalBasis ; owl:equivalentClass eugdpr:A6-1-e .
+gdprkg:LegalBasisLegitimateInterests a owl:Class ; rdfs:label "Legal basis: legitimate interests (Art 6(1)(f))"@en ;
+    rdfs:subClassOf gdprkg:LegalBasis ; owl:equivalentClass eugdpr:A6-1-f .
+
+gdprkg:Consent a owl:Class ; rdfs:label "Consent"@en ;
+    rdfs:subClassOf gdprkg:GroundedConcept ;
+    rdfs:subClassOf gdprkg:PrimaryNormativeUnit ;
+    rdfs:subClassOf gdprkg:DisclosableConcept ;
+    owl:equivalentClass gconsent:Consent ;
+    rdfs:seeAlso dpv:Consent ;
+    rdfs:comment "The consent entity/state (Art 7). Kept distinct from gdprkg:LegalBasisConsent (the Art 6(1)(a) lawful basis)."@en .
+
+gdprkg:Safeguard a owl:Class ; rdfs:label "Safeguard"@en ;
+    rdfs:subClassOf dpv:TechnicalOrganisationalMeasure , gdprkg:DisclosableConcept ;
+    rdfs:comment "Appropriate safeguard / technical-organisational measure (e.g. Art 46). Broader external → rdfs:subClassOf."@en .
+
+gdprkg:TransferMechanism a owl:Class ;
+    rdfs:label "Transfer mechanism"@en ;
+    rdfs:subClassOf gdprkg:GroundedConcept ;
+    rdfs:seeAlso eugdpr:DataTransferTool ;
+    rdfs:comment """An instrument through which the appropriate safeguards required by Art 46(1) are provided, e.g. binding corporate rules (46(2)(b)), standard data protection clauses (46(2)(c)/(d)), an approved code of conduct (46(2)(e)), contractual clauses (46(3)(a)). The 46(2)/(3) stems read 'the appropriate safeguards ... may be provided for ... by:', an instrumental reading: these are the means through which safeguards are provided, not the safeguards themselves. Deliberately not rdfs:subClassOf gdprkg:Safeguard, which is a DisclosableConcept. Not aligned to eu-gdpr:DataTransferTool by subclassing (it types an organisational measure and would place mechanisms and safeguards under a common DPV ancestor), nor to the DPV-GDPR Article 46 classes, which type the instruments as legal bases; rdfs:seeAlso is recorded instead."""@en .
+
+gdprkg:RetentionPeriod a owl:Class ; rdfs:label "Retention period"@en ;
+    rdfs:subClassOf dpv:StorageDuration , gdprkg:DisclosableConcept .
+
+gdprkg:Transfer a owl:Class ; rdfs:label "Transfer"@en ;
+    rdfs:subClassOf dpv:Transfer , gdprkg:DisclosableConcept ;
+    rdfs:seeAlso dpv:CrossBorderTransfer ;
+    rdfs:comment "Transfer of personal data (Art 13(1)(f)/14(1)(f); Chapter V). dpv:DataTransfer does NOT exist; aligned to dpv:Transfer with seeAlso dpv:CrossBorderTransfer for international transfers."@en .
+
+gdprkg:ReferencedDataSubjectRight a owl:Class ; rdfs:label "Referenced data-subject right"@en ;
+    rdfs:subClassOf gdprkg:Right ;
+    rdfs:subClassOf dpv:DataSubjectRight ;
+    rdfs:comment "A data-subject right that the pilot articles refer to (e.g. the rights listed in 13(2)(b); the Art 7(3) withdrawal right). Aligned to dpv:DataSubjectRight."@en .
+
+gdprkg:ProvenanceRecord a owl:Class ; rdfs:label "Provenance record"@en ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:comment "The derivation/review metadata record (an Entity). Distinct from the event that produced it."@en .
+
+gdprkg:MappingReviewActivity a owl:Class ; rdfs:label "Mapping/review activity"@en ;
+    rdfs:subClassOf prov:Activity ;
+    rdfs:comment "The extraction/mapping/review EVENT that produced a node (a prov:Activity). Distinct node from the ProvenanceRecord it generates."@en .
+
+gdprkg:Reviewer a owl:Class ; rdfs:label "Reviewer"@en ;
+    rdfs:subClassOf prov:Agent .
+
+gdprkg:PolicySegment      a owl:Class ; rdfs:label "Policy segment"@en ;
+    rdfs:comment "Optional evidence layer; not legal source. Segregated from the legal-source graph."@en .
+gdprkg:Evidence           a owl:Class ; rdfs:label "Evidence"@en .
+gdprkg:ObservedEvidence   a owl:Class ; rdfs:label "Observed evidence"@en ; rdfs:subClassOf gdprkg:Evidence .
+gdprkg:ComplianceAssessment a owl:Class ; rdfs:label "Compliance assessment"@en ;
+    rdfs:comment "Optional advisory output. NEVER legal truth; kept separate from the legal-source graph."@en .
+gdprkg:Violation          a owl:Class ; rdfs:label "Violation"@en ;
+    rdfs:comment "Optional advisory output. NEVER legal truth."@en .
+
+gdprkg:hasArticle a owl:ObjectProperty ; rdfs:label "HAS_ARTICLE" ;
+    rdfs:domain gdprkg:Regulation ; rdfs:range gdprkg:Article .
+gdprkg:hasParagraph a owl:ObjectProperty ; rdfs:label "HAS_PARAGRAPH" ;
+    rdfs:domain gdprkg:Article ; rdfs:range gdprkg:Paragraph .
+gdprkg:hasPoint a owl:ObjectProperty ; rdfs:label "HAS_POINT" ;
+    rdfs:domain gdprkg:Paragraph ; rdfs:range gdprkg:Point .
+
+gdprkg:groundedIn a owl:ObjectProperty ; rdfs:label "GROUNDED_IN" ;
+    rdfs:domain gdprkg:GroundedConcept ;
+    rdfs:range gdprkg:LegalProvision ;
+    rdfs:subPropertyOf dcterms:source ;
+    rdfs:seeAlso prov:wasDerivedFrom ;
+    rdfs:comment "Canonical grounding: a grounded concept → the provision that establishes it. Applies UNIFORMLY to every normative element AND to LegalBasis and Consent. Original design decision (project-specific grounding invariant); subPropertyOf dcterms:source per review."@en .
+gdprkg:sourceOf a owl:ObjectProperty ; rdfs:label "SOURCE_OF" ;
+    owl:inverseOf gdprkg:groundedIn ;
+    rdfs:domain gdprkg:LegalProvision ; rdfs:range gdprkg:GroundedConcept ;
+    rdfs:comment "Reasoner-inferred inverse of groundedIn."@en .
+
+gdprkg:imposesObligationOn a owl:ObjectProperty ; rdfs:label "IMPOSES_OBLIGATION_ON" ;
+    rdfs:domain gdprkg:Obligation ; rdfs:range gdprkg:Actor .
+gdprkg:grantsRightTo a owl:ObjectProperty ; rdfs:label "GRANTS_RIGHT_TO" ;
+    rdfs:domain gdprkg:Right ; rdfs:range gdprkg:Actor .
+
+gdprkg:grantsPermissionTo a owl:ObjectProperty ; rdfs:label "GRANTS_PERMISSION_TO" ;
+    rdfs:domain gdprkg:Permission ; rdfs:range gdprkg:Actor ;
+    rdfs:seeAlso odrl:assignee ;
+    rdfs:comment "The actor who holds the permission. Mirrors imposesObligationOn/grantsRightTo (one bearer property per deontic type). Local by design (same posture as the Permission class); odrl:assignee is a weak pointer only: ODRL models policy-expression roles, not legal-norm bearers. Original design addition; no citation asserted."@en .
+
+gdprkg:referencesActor a owl:ObjectProperty ; rdfs:label "REFERENCES_ACTOR" ;
+    rdfs:domain gdprkg:Obligation ; rdfs:range gdprkg:Actor ;
+    rdfs:comment "The actor an obligation is about (the referenced, non-bearer party, e.g. the DPO, the controller's representative, the supervisory authority). Distinct from gdprkg:imposesObligationOn, which names the bearer. Original design addition."@en .
+
+gdprkg:disclosedToDataSubject a owl:ObjectProperty ; rdfs:label "DISCLOSED_TO_DATA_SUBJECT" ;
+    rdfs:domain gdprkg:Obligation ; rdfs:range gdprkg:DataSubject ;
+    rdfs:comment "The data subject an information/disclosure obligation is owed to. Distinct from gdprkg:imposesObligationOn (the bearer) and from gdprkg:referencesActor (the non-bearer actor the duty is about). Original design addition."@en .
+
+gdprkg:disclosesConcept a owl:ObjectProperty ; rdfs:label "DISCLOSES_CONCEPT" ;
+    rdfs:domain gdprkg:Obligation ;
+    rdfs:range gdprkg:DisclosableConcept ;
+    rdfs:comment "The domain concept that an information/disclosure obligation discloses (e.g. 13(1)(c) purposes -> Purpose; 13(2)(a) storage -> RetentionPeriod; 13(1)(f) -> Transfer/Safeguard; 13(1)(e) -> Recipient). Range gdprkg:DisclosableConcept, validated by gdprsh:DisclosableConceptRangeShape. Original design addition."@en .
+
+gdprkg:referencesProvision a owl:ObjectProperty ; rdfs:label "REFERENCES_PROVISION" ;
+    rdfs:domain gdprkg:NormativeElement ;
+    rdfs:range eli:LegalResourceSubdivision ;
+    rdfs:subPropertyOf dcterms:references ;
+    rdfs:comment "A norm or condition cross-references a provision. Range eli:LegalResourceSubdivision covers both in-scope gdprkg:LegalProvision and out-of-scope gdprkg:ReferencedProvision. Distinct from gdprkg:groundedIn (source of the norm versus lateral cross-reference). rdfs:subPropertyOf dcterms:references."@en .
+
+gdprkg:reliesOnLegalBasis a owl:ObjectProperty ; rdfs:label "RELIES_ON_LEGAL_BASIS" ;
+    rdfs:domain gdprkg:NormativeElement ; rdfs:range gdprkg:LegalBasis ;
+    rdfs:comment "Norm/condition -> the specific lawful basis it relies on (direct cross-article traceability). DISTINCT from gdprkg:requiresLegalBasis (domain ProcessingActivity)."@en .
+
+gdprkg:appliesIf a owl:ObjectProperty ; rdfs:label "APPLIES_IF" ;
+    rdfs:domain gdprkg:PrimaryNormativeUnit ; rdfs:range gdprkg:Condition ;
+    rdfs:comment "The norm applies only if the condition holds. Domain PrimaryNormativeUnit, so a LegalBasis carrying a condition is inferred to be a PrimaryNormativeUnit."@en .
+gdprkg:hasException a owl:ObjectProperty ; rdfs:label "HAS_EXCEPTION" ;
+    rdfs:domain gdprkg:PrimaryNormativeUnit ; rdfs:range gdprkg:Exception ;
+    rdfs:comment "The norm does not apply where the exception holds. Domain PrimaryNormativeUnit, so a LegalBasis carrying an exception is inferred to be a PrimaryNormativeUnit."@en .
+gdprkg:notApplicableIf a owl:ObjectProperty ; rdfs:label "NOT_APPLICABLE_IF" ;
+    rdfs:domain gdprkg:NormativeElement ;
+    rdfs:range [ a owl:Class ; owl:unionOf ( gdprkg:Condition gdprkg:Exception ) ] .
+gdprkg:hasLegalEffect a owl:ObjectProperty ; rdfs:label "HAS_LEGAL_EFFECT" ;
+    rdfs:domain gdprkg:NormativeElement ; rdfs:range gdprkg:LegalEffect ;
+    rdfs:comment "Attaches a LegalEffect (e.g. Art 7(2) 'not binding') to a normative element."@en .
+
+gdprkg:requiresLegalBasis a owl:ObjectProperty ; rdfs:label "REQUIRES_LEGAL_BASIS" ;
+    rdfs:domain gdprkg:ProcessingActivity ; rdfs:range gdprkg:LegalBasis .
+gdprkg:requiresSafeguard a owl:ObjectProperty ; rdfs:label "REQUIRES_SAFEGUARD" ;
+    rdfs:domain gdprkg:Transfer ; rdfs:range gdprkg:Safeguard .
+
+gdprkg:providesSafeguard a owl:ObjectProperty ; rdfs:label "PROVIDES_SAFEGUARD" ;
+    rdfs:domain gdprkg:TransferMechanism ; rdfs:range gdprkg:Safeguard ;
+    rdfs:seeAlso dpv:hasOrganisationalMeasure ;
+    rdfs:comment "The safeguard an Art 46(2)/(3) transfer mechanism provides, under the instrumental reading of the 46(2)/(3) stems. Counterpart of gdprkg:requiresSafeguard (Transfer -> Safeguard). Domain and range are inference axioms, not constraints. Original design addition."@en .
+gdprkg:involvesProcessing a owl:ObjectProperty ; rdfs:label "INVOLVES_PROCESSING" ;
+    rdfs:domain gdprkg:ProcessingActivity ; rdfs:range gdprkg:ProcessingAction .
+gdprkg:involvesDataType a owl:ObjectProperty ; rdfs:label "INVOLVES_DATA_TYPE" ;
+    rdfs:domain gdprkg:ProcessingActivity ; rdfs:range gdprkg:DataCategory .
+gdprkg:hasPurpose a owl:ObjectProperty ; rdfs:label "HAS_PURPOSE" ;
+    rdfs:domain gdprkg:ProcessingActivity ; rdfs:range gdprkg:Purpose .
+gdprkg:hasRetentionPeriod a owl:ObjectProperty ; rdfs:label "HAS_RETENTION_PERIOD" ;
+    rdfs:domain gdprkg:ProcessingActivity ; rdfs:range gdprkg:RetentionPeriod .
+gdprkg:transferredTo a owl:ObjectProperty ; rdfs:label "TRANSFERRED_TO" ;
+    rdfs:domain gdprkg:Transfer ; rdfs:range gdprkg:TransferDestination ;
+    rdfs:comment "A transfer goes to a gdprkg:TransferDestination (third country, territory or international organisation), kept distinct from the 13(1)(e) recipient."@en .
+
+gdprkg:hasProvenance a owl:ObjectProperty ; rdfs:label "HAS_PROVENANCE" ;
+    rdfs:range gdprkg:ProvenanceRecord ;
+    rdfs:seeAlso prov:wasGeneratedBy ;
+    rdfs:comment "Links a generated node to its ProvenanceRecord. No core PROV property fits node-to-record, so rdfs:seeAlso (not subPropertyOf) prov:wasGeneratedBy. The PROV derivation is carried by ProvenanceRecord prov:wasGeneratedBy MappingReviewActivity and prov:wasAttributedTo an Agent; presence is enforced by SHACL."@en .
+
+gdprkg:observedIn a owl:ObjectProperty ; rdfs:label "OBSERVED_IN" ;
+    rdfs:domain gdprkg:ObservedEvidence ; rdfs:range gdprkg:PolicySegment .
+gdprkg:supportedBy a owl:ObjectProperty ; rdfs:label "SUPPORTED_BY" ; rdfs:range gdprkg:Evidence .
+gdprkg:assessedAs a owl:ObjectProperty ; rdfs:label "ASSESSED_AS" ;
+    rdfs:domain gdprkg:NormativeElement ; rdfs:range gdprkg:ComplianceAssessment .
+gdprkg:violates a owl:ObjectProperty ; rdfs:label "VIOLATES" ;
+    rdfs:domain gdprkg:ComplianceAssessment ; rdfs:range gdprkg:NormativeElement .
+
+gdprkg:hasTimeLimit a owl:DatatypeProperty ; rdfs:label "hasTimeLimit" ;
+    rdfs:domain gdprkg:Obligation ; rdfs:range xsd:string ;
+    rdfs:comment "Fixed time limit for performing an obligation (e.g. Art 14(3)(a) 'within one month'), kept as the legal text. Event-triggered timing is modelled with Condition nodes and appliesIf."@en .
+
+gdprkg:reviewStatus a owl:DatatypeProperty ; rdfs:label "reviewStatus" ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Human/legal review status of a generated node. Required presence on primary normative units is a SHACL constraint, not an OWL axiom."@en .
+
+gdprkg:LegalProvision rdfs:seeAlso oa:TextPositionSelector .
+
+gdprkg:workingTextSource a owl:DatatypeProperty ; rdfs:label "workingTextSource" ;
+    rdfs:range xsd:anyURI ;
+    rdfs:comment "Third-party reading copy of the article consulted while modelling. Not the grounding source: provision offsets resolve against the digest-pinned EUR-Lex text in sources/."@en .

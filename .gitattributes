@@ -1,0 +1,5 @@
+# Files are compared by hash and by exact row counts: no line-ending conversion.
+* -text
+
+*.ttl  linguist-language=Turtle
+*.rq   linguist-language=SPARQL

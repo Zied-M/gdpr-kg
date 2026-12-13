@@ -1,0 +1,529 @@
+@prefix gdprkg:  <https://w3id.org/gdprkg#> .
+@prefix ex:      <https://w3id.org/gdprkg/data#> .
+@prefix eli:     <http://data.europa.eu/eli/ontology#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix oa:      <http://www.w3.org/ns/oa#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/gdprkg/data/art14>
+    a owl:Ontology ;
+    rdfs:label "GDPR Article 14 instance graph (ABox)"@en ;
+    owl:versionInfo "0.1.0 (draft; reviewStatus=draft on every primary normative unit)" ;
+    rdfs:comment "Instantiation of GDPR Article 14 against the gdprkg TBox. Controller-borne point-level Obligations, each grounded in its Point (14(4) at the Paragraph), with one shared ProvenanceRecord. Four 14(5) Exception nodes, each shared across the paragraph-1-to-4 obligations it governs. 14(3) timing: a fixed deadline (hasTimeLimit) from 14(3)(a) plus two event-trigger Conditions from 14(3)(b) and (c). The Article 6 lawful-basis references of 14(2)(b) and (d) point to the Article 6 Points and bases; the canonical ex:concept-* domain nodes are shared with Article 13, not copied."@en ;
+    owl:imports <https://w3id.org/gdprkg> .
+
+ex:gdpr a gdprkg:Regulation ;
+    rdfs:label "Regulation (EU) 2016/679 (GDPR)"@en ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/oj> ;
+    gdprkg:hasArticle ex:art14 .
+
+ex:art14 a gdprkg:Article ;
+    rdfs:label "Article 14"@en ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/art_14> ;
+    gdprkg:workingTextSource "https://gdpr-info.eu/art-14-gdpr/"^^xsd:anyURI ;
+    gdprkg:hasParagraph ex:art14-p1 , ex:art14-p2 , ex:art14-p3 , ex:art14-p4 , ex:art14-p5 .
+
+ex:art14-p1 a gdprkg:Paragraph ; rdfs:label "Article 14(1)"@en ;
+    oa:start 0 ;
+    oa:end   1034 ;
+    gdprkg:hasPoint ex:art14-p1-a , ex:art14-p1-b , ex:art14-p1-c , ex:art14-p1-d , ex:art14-p1-e , ex:art14-p1-f .
+
+ex:art14-p1-a a gdprkg:Point ; rdfs:label "Article 14(1)(a)"@en ;
+    oa:start 147 ;
+    oa:end   264 .
+ex:art14-p1-b a gdprkg:Point ; rdfs:label "Article 14(1)(b)"@en ;
+    oa:start 265 ;
+    oa:end   338 .
+ex:art14-p1-c a gdprkg:Point ; rdfs:label "Article 14(1)(c)"@en ;
+    oa:start 339 ;
+    oa:end   461 .
+ex:art14-p1-d a gdprkg:Point ; rdfs:label "Article 14(1)(d)"@en ;
+    oa:start 462 ;
+    oa:end   508 .
+ex:art14-p1-e a gdprkg:Point ; rdfs:label "Article 14(1)(e)"@en ;
+    oa:start 509 ;
+    oa:end   585 .
+ex:art14-p1-f a gdprkg:Point ; rdfs:label "Article 14(1)(f)"@en ;
+    oa:start 586 ;
+    oa:end   1034 .
+
+ex:art14-p2 a gdprkg:Paragraph ; rdfs:label "Article 14(2)"@en ;
+    oa:start 1035 ;
+    oa:end   2475 ;
+    gdprkg:hasPoint ex:art14-p2-a , ex:art14-p2-b , ex:art14-p2-c , ex:art14-p2-d , ex:art14-p2-e , ex:art14-p2-f , ex:art14-p2-g .
+
+ex:art14-p2-a a gdprkg:Point ; rdfs:label "Article 14(2)(a)"@en ;
+    oa:start 1258 ;
+    oa:end   1388 .
+ex:art14-p2-b a gdprkg:Point ; rdfs:label "Article 14(2)(b)"@en ;
+    oa:start 1389 ;
+    oa:end   1524 .
+ex:art14-p2-c a gdprkg:Point ; rdfs:label "Article 14(2)(c)"@en ;
+    oa:start 1525 ;
+    oa:end   1769 .
+ex:art14-p2-d a gdprkg:Point ; rdfs:label "Article 14(2)(d)"@en ;
+    oa:start 1770 ;
+    oa:end   2005 .
+ex:art14-p2-e a gdprkg:Point ; rdfs:label "Article 14(2)(e)"@en ;
+    oa:start 2006 ;
+    oa:end   2070 .
+ex:art14-p2-f a gdprkg:Point ; rdfs:label "Article 14(2)(f)"@en ;
+    oa:start 2071 ;
+    oa:end   2190 .
+ex:art14-p2-g a gdprkg:Point ; rdfs:label "Article 14(2)(g)"@en ;
+    oa:start 2191 ;
+    oa:end   2475 .
+
+ex:art14-p3 a gdprkg:Paragraph ; rdfs:label "Article 14(3)"@en ;
+    oa:start 2476 ;
+    oa:end   3018 ;
+    gdprkg:hasPoint ex:art14-p3-a , ex:art14-p3-b , ex:art14-p3-c .
+
+ex:art14-p3-a a gdprkg:Point ; rdfs:label "Article 14(3)(a)"@en ;
+    oa:start 2559 ;
+    oa:end   2746 .
+ex:art14-p3-b a gdprkg:Point ; rdfs:label "Article 14(3)(b)"@en ;
+    oa:start 2747 ;
+    oa:end   2905 .
+ex:art14-p3-c a gdprkg:Point ; rdfs:label "Article 14(3)(c)"@en ;
+    oa:start 2906 ;
+    oa:end   3018 .
+
+ex:art14-p4 a gdprkg:Paragraph ; rdfs:label "Article 14(4)"@en ;
+    oa:start 3019 ;
+    oa:end   3351 .
+
+ex:art14-p5 a gdprkg:Paragraph ; rdfs:label "Article 14(5)"@en ;
+    oa:start 3352 ;
+    oa:end   4540 ;
+    gdprkg:hasPoint ex:art14-p5-a , ex:art14-p5-b , ex:art14-p5-c , ex:art14-p5-d .
+
+ex:art14-p5-a a gdprkg:Point ; rdfs:label "Article 14(5)(a)"@en ;
+    oa:start 3411 ;
+    oa:end   3460 .
+
+ex:art14-p5-b a gdprkg:Point ; rdfs:label "Article 14(5)(b)"@en ;
+    oa:start 3461 ;
+    oa:end   4143 .
+ex:art14-p5-c a gdprkg:Point ; rdfs:label "Article 14(5)(c)"@en ;
+    oa:start 4144 ;
+    oa:end   4353 .
+ex:art14-p5-d a gdprkg:Point ; rdfs:label "Article 14(5)(d)"@en ;
+    oa:start 4354 ;
+    oa:end   4540 .
+
+ex:ref-art89 a gdprkg:ReferencedProvision ;
+    rdfs:label "Article 89(1) (safeguards for archiving/research/statistical processing; referenced, out of scope)"@en .
+
+ex:actor-controller a gdprkg:Controller .
+ex:actor-controller-representative a gdprkg:Actor_ControllerRepresentative .
+ex:actor-dpo a gdprkg:Actor_DataProtectionOfficer .
+ex:actor-supervisory-authority a gdprkg:Actor_SupervisoryAuthority .
+ex:actor-data-subject a gdprkg:DataSubject .
+
+ex:actor-personal-data-source a gdprkg:Actor_PersonalDataSource ;
+    rdfs:label "Source from which the personal data originate (Art 14(2)(f))"@en .
+
+ex:concept-purpose   a gdprkg:Purpose .
+ex:concept-recipient a gdprkg:Recipient .
+ex:concept-retention a gdprkg:RetentionPeriod .
+ex:concept-safeguard a gdprkg:Safeguard .
+ex:concept-transfer  a gdprkg:Transfer .
+
+ex:concept-data-category a gdprkg:DataCategory ;
+    rdfs:label "Categories of personal data concerned (Art 14(1)(d))"@en .
+
+ex:prov-art14 a gdprkg:ProvenanceRecord ; rdfs:label "Provenance: Art-14 initial mapping (draft)"@en ;
+    prov:wasGeneratedBy ex:act-art14-mapping ;
+    prov:wasAttributedTo ex:modeller .
+ex:act-art14-mapping a gdprkg:MappingReviewActivity ; rdfs:label "Art-14 extraction/mapping activity"@en ;
+    prov:wasAssociatedWith ex:modeller .
+ex:modeller a gdprkg:Reviewer ; rdfs:label "Knowledge-graph modeller (pending legal review)"@en .
+
+ex:cond-14-1-a-representative-applicable a gdprkg:Condition ;
+    rdfs:label "where applicable (a controller's representative exists) (Art 14(1)(a))"@en ;
+    gdprkg:groundedIn ex:art14-p1-a .
+
+ex:cond-14-1-b-dpo-applicable a gdprkg:Condition ;
+    rdfs:label "where applicable (a data protection officer exists) (Art 14(1)(b))"@en ;
+    gdprkg:groundedIn ex:art14-p1-b .
+
+ex:cond-14-1-e-recipients-exist a gdprkg:Condition ;
+    rdfs:label "recipients or categories of recipients exist (if any) (Art 14(1)(e))"@en ;
+    gdprkg:groundedIn ex:art14-p1-e .
+
+ex:cond-14-1-f-transfer-intended a gdprkg:Condition ;
+    rdfs:label "where applicable, the controller intends to transfer personal data to a recipient in a third country or international organisation (Art 14(1)(f))"@en ;
+    gdprkg:groundedIn ex:art14-p1-f .
+
+ex:cond-14-1-f-transfer-safeguarded a gdprkg:Condition ;
+    rdfs:label "the transfer is one referred to in Article 46 or 47, or the second subparagraph of Article 49(1) (Art 14(1)(f))"@en ;
+    gdprkg:groundedIn ex:art14-p1-f ;
+    gdprkg:referencesProvision ex:art46 , ex:ref-art47 , ex:ref-art49 .
+
+ex:cond-14-2-b-based-on-li a gdprkg:Condition ;
+    rdfs:label "the processing is based on point (f) of Article 6(1) (Art 14(2)(b))"@en ;
+    gdprkg:groundedIn ex:art14-p2-b ;
+    gdprkg:referencesProvision ex:art6-p1-f ;
+    gdprkg:reliesOnLegalBasis ex:basis-legitimate-interests .
+
+ex:cond-14-2-d-consent-basis a gdprkg:Condition ;
+    rdfs:label "processing is based on point (a) of Article 6(1) or point (a) of Article 9(2) (Art 14(2)(d))"@en ;
+    gdprkg:groundedIn ex:art14-p2-d ;
+    gdprkg:referencesProvision ex:art6-p1-a , ex:ref-art9-2-a ;
+    gdprkg:reliesOnLegalBasis ex:basis-consent .
+
+ex:cond-14-2-f-publicly-accessible-applicable a gdprkg:Condition ;
+    rdfs:label "if applicable (the personal data came from publicly accessible sources) (Art 14(2)(f))"@en ;
+    gdprkg:groundedIn ex:art14-p2-f .
+
+ex:cond-14-3-b-first-communication a gdprkg:Condition ;
+    rdfs:label "if the personal data are to be used for communication with the data subject: at the latest at the time of the first communication to that data subject (Art 14(3)(b))"@en ;
+    gdprkg:groundedIn ex:art14-p3-b .
+
+ex:cond-14-3-c-first-disclosure a gdprkg:Condition ;
+    rdfs:label "if a disclosure to another recipient is envisaged: at the latest when the personal data are first disclosed (Art 14(3)(c))"@en ;
+    gdprkg:groundedIn ex:art14-p3-c .
+
+ex:cond-14-4-further-processing a gdprkg:Condition ;
+    rdfs:label "the controller intends to further process the personal data for a purpose other than that for which the personal data were obtained (Art 14(4))"@en ;
+    gdprkg:groundedIn ex:art14-p4 .
+
+ex:cond-14-4-prior a gdprkg:Condition ;
+    rdfs:label "prior to that further processing (temporal) (Art 14(4))"@en ;
+    gdprkg:groundedIn ex:art14-p4 .
+
+ex:exc-art14-5-a-already-has-info a gdprkg:Exception ;
+    rdfs:label "Paragraphs 1 to 4 do not apply where/insofar as the data subject already has the information (Art 14(5)(a))"@en ;
+    gdprkg:groundedIn ex:art14-p5-a ;
+    gdprkg:referencesProvision ex:art14-p1 , ex:art14-p2 , ex:art14-p3 , ex:art14-p4 .
+
+ex:exc-art14-5-b-impossible-disproportionate a gdprkg:Exception ;
+    rdfs:label "Paragraphs 1 to 4 do not apply where/insofar as the provision of the information proves impossible or would involve a disproportionate effort, in particular for archiving in the public interest, scientific or historical research or statistical purposes subject to the conditions and safeguards of Article 89(1), or in so far as the paragraph-1 obligation is likely to render impossible or seriously impair the achievement of the objectives of that processing (Art 14(5)(b))"@en ;
+    gdprkg:groundedIn ex:art14-p5-b ;
+
+    gdprkg:referencesProvision ex:ref-art89 ;
+    gdprkg:referencesProvision ex:art14-p1 , ex:art14-p2 , ex:art14-p3 , ex:art14-p4 .
+
+ex:exc-art14-5-c-laid-down-by-law a gdprkg:Exception ;
+    rdfs:label "Paragraphs 1 to 4 do not apply where/insofar as obtaining or disclosure is expressly laid down by Union or Member State law to which the controller is subject and which provides appropriate measures to protect the data subject's legitimate interests (Art 14(5)(c))"@en ;
+    gdprkg:groundedIn ex:art14-p5-c ;
+    gdprkg:referencesProvision ex:ref-union-ms-law ;
+    gdprkg:referencesProvision ex:art14-p1 , ex:art14-p2 , ex:art14-p3 , ex:art14-p4 .
+
+ex:exc-art14-5-d-professional-secrecy a gdprkg:Exception ;
+    rdfs:label "Paragraphs 1 to 4 do not apply where/insofar as the personal data must remain confidential subject to an obligation of professional secrecy regulated by Union or Member State law, including a statutory obligation of secrecy (Art 14(5)(d))"@en ;
+    gdprkg:groundedIn ex:art14-p5-d ;
+    gdprkg:referencesProvision ex:ref-union-ms-law ;
+    gdprkg:referencesProvision ex:art14-p1 , ex:art14-p2 , ex:art14-p3 , ex:art14-p4 .
+
+ex:obl-art14-1-a-controller-identity a gdprkg:Obligation ;
+    rdfs:label "Provide the identity and contact details of the controller (Art 14(1)(a))"@en ;
+    gdprkg:groundedIn ex:art14-p1-a ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-1-a-representative-identity a gdprkg:Obligation ;
+    rdfs:label "Provide the identity and contact details of the controller's representative (Art 14(1)(a))"@en ;
+    gdprkg:groundedIn ex:art14-p1-a ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesActor ex:actor-controller-representative ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-1-a-representative-applicable ,
+                     ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-1-b-dpo-contact a gdprkg:Obligation ;
+    rdfs:label "Provide the contact details of the data protection officer (Art 14(1)(b))"@en ;
+    gdprkg:groundedIn ex:art14-p1-b ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesActor ex:actor-dpo ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-1-b-dpo-applicable ,
+                     ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-1-c-purposes a gdprkg:Obligation ;
+    rdfs:label "Provide the purposes of the processing for which the personal data are intended (Art 14(1)(c))"@en ;
+    gdprkg:groundedIn ex:art14-p1-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-purpose ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-1-c-legal-basis a gdprkg:Obligation ;
+    rdfs:label "Provide the legal basis for the processing (Art 14(1)(c))"@en ;
+    gdprkg:groundedIn ex:art14-p1-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesProvision ex:art6 ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-1-d-data-categories a gdprkg:Obligation ;
+    rdfs:label "Provide the categories of personal data concerned (Art 14(1)(d))"@en ;
+    gdprkg:groundedIn ex:art14-p1-d ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-data-category ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-1-e-recipients a gdprkg:Obligation ;
+    rdfs:label "Provide the recipients or categories of recipients of the personal data (Art 14(1)(e))"@en ;
+    gdprkg:groundedIn ex:art14-p1-e ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-recipient ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-1-e-recipients-exist ,
+                     ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-1-f-transfer-fact a gdprkg:Obligation ;
+    rdfs:label "Provide the fact of intended transfer to a recipient in a third country or international organisation and the existence/absence of a Commission adequacy decision (Art 14(1)(f))"@en ;
+    gdprkg:groundedIn ex:art14-p1-f ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-transfer ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-1-f-transfer-intended ,
+                     ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-1-f-transfer-safeguards a gdprkg:Obligation ;
+    rdfs:label "Provide reference to the appropriate/suitable safeguards and the means to obtain a copy of them or where they have been made available (Art 14(1)(f))"@en ;
+    gdprkg:groundedIn ex:art14-p1-f ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-safeguard ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-1-f-transfer-safeguarded ,
+                     ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-a-storage-period a gdprkg:Obligation ;
+    rdfs:label "Provide the storage period, or the criteria used to determine it (Art 14(2)(a))"@en ;
+    gdprkg:groundedIn ex:art14-p2-a ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-retention ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-b-legitimate-interests a gdprkg:Obligation ;
+    rdfs:label "Provide the legitimate interests pursued by the controller or by a third party (Art 14(2)(b))"@en ;
+    gdprkg:groundedIn ex:art14-p2-b ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-2-b-based-on-li ,
+                     ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-c-right-access a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right of access (14(2)(c), item 1/6)"@en ;
+    gdprkg:groundedIn ex:art14-p2-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-c-right-rectification a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to rectification (14(2)(c), item 2/6)"@en ;
+    gdprkg:groundedIn ex:art14-p2-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-c-right-erasure a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to erasure (14(2)(c), item 3/6)"@en ;
+    gdprkg:groundedIn ex:art14-p2-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-c-right-restriction a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to restriction of processing (14(2)(c), item 4/6)"@en ;
+    gdprkg:groundedIn ex:art14-p2-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-c-right-object a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to object to processing (14(2)(c), item 5/6)"@en ;
+    gdprkg:groundedIn ex:art14-p2-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-c-right-portability a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to data portability (14(2)(c), item 6/6)"@en ;
+    gdprkg:groundedIn ex:art14-p2-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-d-withdraw-consent a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to withdraw consent at any time, without affecting the lawfulness of processing based on consent before its withdrawal (Art 14(2)(d))"@en ;
+    gdprkg:groundedIn ex:art14-p2-d ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-2-d-consent-basis ,
+                     ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-e-lodge-complaint a gdprkg:Obligation ;
+    rdfs:label "Inform of the right to lodge a complaint with a supervisory authority (Art 14(2)(e))"@en ;
+    gdprkg:groundedIn ex:art14-p2-e ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesActor ex:actor-supervisory-authority ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-f-source a gdprkg:Obligation ;
+    rdfs:label "Provide from which source the personal data originate (Art 14(2)(f), item 1/2)"@en ;
+    gdprkg:groundedIn ex:art14-p2-f ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesActor ex:actor-personal-data-source ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-f-publicly-accessible a gdprkg:Obligation ;
+    rdfs:label "Provide, if applicable, whether the personal data came from publicly accessible sources (Art 14(2)(f), item 2/2)"@en ;
+    gdprkg:groundedIn ex:art14-p2-f ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesActor ex:actor-personal-data-source ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-2-f-publicly-accessible-applicable ,
+                     ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-2-g-automated-decision a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of automated decision-making incl. profiling, with meaningful information about the logic involved, the significance and the envisaged consequences (Art 14(2)(g))"@en ;
+    gdprkg:groundedIn ex:art14-p2-g ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesProvision ex:ref-art22 ;
+    gdprkg:hasTimeLimit "within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed" ;
+    gdprkg:appliesIf ex:cond-14-3-b-first-communication , ex:cond-14-3-c-first-disclosure ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-4-further-processing-info a gdprkg:Obligation ;
+    rdfs:label "Provide information on the new purpose and any relevant further information referred to in paragraph 2, prior to further processing (Art 14(4))"@en ;
+    gdprkg:groundedIn ex:art14-p4 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-14-4-further-processing , ex:cond-14-4-prior ;
+    gdprkg:hasException ex:exc-art14-5-a-already-has-info , ex:exc-art14-5-b-impossible-disproportionate ,
+                        ex:exc-art14-5-c-laid-down-by-law , ex:exc-art14-5-d-professional-secrecy ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art14-5-b-protective-measures a gdprkg:Obligation ;
+    rdfs:label "Take appropriate measures to protect the data subject's rights and freedoms and legitimate interests, including making the information publicly available, where the 14(5)(b) exemption applies (Art 14(5)(b), second sentence)"@en ;
+    gdprkg:groundedIn ex:art14-p5-b ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:hasProvenance ex:prov-art14 ; gdprkg:reviewStatus "draft" .
+
+ex:cond-collected-from-data-subject a gdprkg:Condition ;
+    gdprkg:groundedIn ex:art14-p1 ;
+    gdprkg:referencesProvision ex:art14-p1 , ex:art14-p2 , ex:art14-p3 , ex:art14-p4 .
+
+ex:obl-art14-1-a-controller-identity gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-1-a-representative-identity gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-1-b-dpo-contact gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-1-c-legal-basis gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-1-c-purposes gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-1-d-data-categories gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-1-e-recipients gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-1-f-transfer-fact gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-1-f-transfer-safeguards gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-a-storage-period gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-b-legitimate-interests gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-c-right-access gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-c-right-erasure gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-c-right-object gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-c-right-portability gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-c-right-rectification gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-c-right-restriction gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-d-withdraw-consent gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-e-lodge-complaint gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-f-publicly-accessible gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-f-source gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-2-g-automated-decision gdprkg:notApplicableIf ex:cond-collected-from-data-subject .
+ex:obl-art14-4-further-processing-info gdprkg:notApplicableIf ex:cond-collected-from-data-subject .

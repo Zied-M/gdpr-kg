@@ -1,0 +1,46 @@
+@prefix gdprkg: <https://w3id.org/gdprkg#> .
+@prefix ex:     <https://w3id.org/gdprkg/test#> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+ex:gdpr    a gdprkg:Regulation ; gdprkg:hasArticle ex:art7 .
+ex:art7    a gdprkg:Article ; gdprkg:hasParagraph ex:art7-p1 , ex:art7-p3 .
+ex:art7-p1 a gdprkg:Paragraph .
+ex:art7-p3 a gdprkg:Paragraph .
+
+ex:reviewer1 a gdprkg:Reviewer .
+ex:act1   a gdprkg:MappingReviewActivity ;
+          prov:wasAssociatedWith ex:reviewer1 .
+ex:prov1  a gdprkg:ProvenanceRecord ;
+          prov:wasGeneratedBy ex:act1 ;
+          prov:wasAttributedTo ex:reviewer1 .
+
+ex:ctrl1 a gdprkg:Controller .
+ex:ds1   a gdprkg:DataSubject .
+
+ex:right-withdraw a gdprkg:Right ;
+    gdprkg:groundedIn ex:art7-p3 ;
+    gdprkg:grantsRightTo ex:ds1 ;
+    gdprkg:hasProvenance ex:prov1 ;
+    gdprkg:reviewStatus "approved" .
+
+ex:obl-easy-withdrawal a gdprkg:Obligation ;
+    gdprkg:groundedIn ex:art7-p3 ;
+    gdprkg:imposesObligationOn ex:ctrl1 ;
+    gdprkg:hasProvenance ex:prov1 ;
+    gdprkg:reviewStatus "draft" .
+
+ex:consent1 a gdprkg:Consent ;
+    gdprkg:groundedIn ex:art7-p1 ;
+    gdprkg:hasProvenance ex:prov1 ;
+    gdprkg:reviewStatus "in_review" .
+
+ex:art9-ref a gdprkg:ReferencedProvision ;
+    rdfs:label "Art 9 (special categories) - referenced, not modelled"@en .
+
+ex:cond-easy-withdrawal a gdprkg:Condition ;
+    gdprkg:groundedIn ex:art7-p3 .
+
+ex:obl-easy-withdrawal gdprkg:appliesIf ex:cond-easy-withdrawal .

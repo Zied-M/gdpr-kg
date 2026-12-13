@@ -1,0 +1,10 @@
+# CQ-C5: Which obligations relate to the same privacy-domain concept?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?concept ?conceptType ?obligation
+WHERE {
+  ?obligation a gdprkg:Obligation ;
+              gdprkg:disclosesConcept ?concept .
+  ?concept a ?conceptType .
+}
+ORDER BY ?conceptType ?obligation

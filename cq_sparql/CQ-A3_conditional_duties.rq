@@ -1,0 +1,9 @@
+# CQ-A3: Which Article 13 information duties are conditional, and on what condition?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+SELECT ?obligation ?condition (STR(?clabel) AS ?condition_text)
+WHERE {
+  ?obligation a gdprkg:Obligation ;
+              gdprkg:appliesIf ?condition .
+  OPTIONAL { ?condition rdfs:label ?clabel }
+}
+ORDER BY ?obligation ?condition

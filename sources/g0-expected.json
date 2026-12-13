@@ -1,0 +1,340 @@
+{
+  "_purpose": "Pinned expected set for sources/g0_source_gate.py. The denominator is fixed here so it cannot move with the numerator.",
+  "normalised_gate": {
+    "total_nodes": 128,
+    "grounding_targets": 64,
+    "targets": [
+      {
+        "article": "art6",
+        "provision": "art6-p1-a",
+        "nodes": 1
+      },
+      {
+        "article": "art6",
+        "provision": "art6-p1-b",
+        "nodes": 1
+      },
+      {
+        "article": "art6",
+        "provision": "art6-p1-c",
+        "nodes": 1
+      },
+      {
+        "article": "art6",
+        "provision": "art6-p1-d",
+        "nodes": 1
+      },
+      {
+        "article": "art6",
+        "provision": "art6-p1-e",
+        "nodes": 1
+      },
+      {
+        "article": "art6",
+        "provision": "art6-p1-f",
+        "nodes": 2
+      },
+      {
+        "article": "art6",
+        "provision": "art6-p1-final",
+        "nodes": 1
+      },
+      {
+        "article": "art6",
+        "provision": "art6-p3",
+        "nodes": 1
+      },
+      {
+        "article": "art12",
+        "provision": "art12-p1",
+        "nodes": 4
+      },
+      {
+        "article": "art12",
+        "provision": "art12-p2",
+        "nodes": 4
+      },
+      {
+        "article": "art12",
+        "provision": "art12-p3",
+        "nodes": 8
+      },
+      {
+        "article": "art12",
+        "provision": "art12-p4",
+        "nodes": 4
+      },
+      {
+        "article": "art12",
+        "provision": "art12-p5",
+        "nodes": 3
+      },
+      {
+        "article": "art12",
+        "provision": "art12-p5-a",
+        "nodes": 1
+      },
+      {
+        "article": "art12",
+        "provision": "art12-p5-b",
+        "nodes": 1
+      },
+      {
+        "article": "art12",
+        "provision": "art12-p6",
+        "nodes": 2
+      },
+      {
+        "article": "art12",
+        "provision": "art12-p7",
+        "nodes": 3
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p1",
+        "nodes": 2
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p1-a",
+        "nodes": 3
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p1-b",
+        "nodes": 2
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p1-c",
+        "nodes": 2
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p1-d",
+        "nodes": 2
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p1-e",
+        "nodes": 2
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p1-f",
+        "nodes": 4
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p2",
+        "nodes": 1
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p2-a",
+        "nodes": 1
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p2-b",
+        "nodes": 6
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p2-c",
+        "nodes": 2
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p2-d",
+        "nodes": 1
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p2-e",
+        "nodes": 1
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p2-f",
+        "nodes": 1
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p3",
+        "nodes": 3
+      },
+      {
+        "article": "art13",
+        "provision": "art13-p4",
+        "nodes": 1
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p1",
+        "nodes": 1
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p1-a",
+        "nodes": 3
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p1-b",
+        "nodes": 2
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p1-c",
+        "nodes": 2
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p1-d",
+        "nodes": 1
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p1-e",
+        "nodes": 2
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p1-f",
+        "nodes": 4
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p2-a",
+        "nodes": 1
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p2-b",
+        "nodes": 2
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p2-c",
+        "nodes": 6
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p2-d",
+        "nodes": 2
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p2-e",
+        "nodes": 1
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p2-f",
+        "nodes": 3
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p2-g",
+        "nodes": 1
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p3-b",
+        "nodes": 1
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p3-c",
+        "nodes": 1
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p4",
+        "nodes": 3
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p5-a",
+        "nodes": 1
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p5-b",
+        "nodes": 2
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p5-c",
+        "nodes": 1
+      },
+      {
+        "article": "art14",
+        "provision": "art14-p5-d",
+        "nodes": 1
+      },
+      {
+        "article": "art46",
+        "provision": "art46-p1",
+        "nodes": 4
+      },
+      {
+        "article": "art46",
+        "provision": "art46-p2-a",
+        "nodes": 1
+      },
+      {
+        "article": "art46",
+        "provision": "art46-p2-b",
+        "nodes": 1
+      },
+      {
+        "article": "art46",
+        "provision": "art46-p2-c",
+        "nodes": 1
+      },
+      {
+        "article": "art46",
+        "provision": "art46-p2-d",
+        "nodes": 1
+      },
+      {
+        "article": "art46",
+        "provision": "art46-p2-e",
+        "nodes": 1
+      },
+      {
+        "article": "art46",
+        "provision": "art46-p2-f",
+        "nodes": 1
+      },
+      {
+        "article": "art46",
+        "provision": "art46-p3-a",
+        "nodes": 1
+      },
+      {
+        "article": "art46",
+        "provision": "art46-p3-b",
+        "nodes": 1
+      },
+      {
+        "article": "art46",
+        "provision": "art46-p4",
+        "nodes": 2
+      }
+    ]
+  },
+  "offset_gate": {
+    "expected_offset_pairs": 75,
+    "unnamed_targets": [
+      {
+        "article": "art6",
+        "provision": "art6-p1-final",
+        "reason": "Article 6(1) final subparagraph. Its IRI local name is not a source unit_id, so leg 3 matches its offsets (those of unit art6-p1-sub2, 1121:1255) against any unit in the article. This is the one target checked against its article rather than a named unit."
+      }
+    ],
+    "exempt_provisions": []
+  }
+}

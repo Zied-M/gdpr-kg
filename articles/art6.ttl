@@ -1,0 +1,129 @@
+@prefix gdprkg:  <https://w3id.org/gdprkg#> .
+@prefix ex:      <https://w3id.org/gdprkg/data#> .
+@prefix eugdpr:  <https://w3id.org/dpv/legal/eu/gdpr#> .
+@prefix eli:     <http://data.europa.eu/eli/ontology#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix oa:      <http://www.w3.org/ns/oa#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/gdprkg/data/art6>
+    a owl:Ontology ;
+    rdfs:label "GDPR Article 6 instance graph (ABox)"@en ;
+    owl:versionInfo "0.1.0 (draft; reviewStatus=draft on every primary normative unit)" ;
+    rdfs:comment "Pilot instantiation of GDPR Article 6 against the gdprkg TBox. Six point-level LegalBasis nodes (6(1)(a)-(f)), each DPV-GDPR-aligned (eugdpr:A6-1-a…f) and GDPRtEXT-grounded; a 6(1)(f) balancing Condition and a 6(1)-final-subparagraph public-authority Exception attached to the legitimate-interests basis; a shared 6(3) Condition (Union/MS law) attached to the legal-obligation and public-task bases; one shared ProvenanceRecord. First genuine cross-article integration test: Art-13's Art-6 references are wired to these bases' grounding provisions. reviewStatus=draft throughout."@en ;
+    owl:imports <https://w3id.org/gdprkg> .
+
+ex:gdpr a gdprkg:Regulation ;
+    rdfs:label "Regulation (EU) 2016/679 (GDPR)"@en ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/oj> ;
+    gdprkg:hasArticle ex:art6 .
+
+ex:art6 a gdprkg:Article ;
+    rdfs:label "Article 6"@en ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/art_6> ;
+    gdprkg:workingTextSource "https://gdpr-info.eu/art-6-gdpr/"^^xsd:anyURI ;
+    gdprkg:hasParagraph ex:art6-p1 , ex:art6-p2 , ex:art6-p3 , ex:art6-p4 .
+
+ex:art6-p1 a gdprkg:Paragraph ; rdfs:label "Article 6(1)"@en ;
+    oa:start 0 ;
+    oa:end   1255 ;
+    gdprkg:hasPoint ex:art6-p1-a , ex:art6-p1-b , ex:art6-p1-c , ex:art6-p1-d , ex:art6-p1-e , ex:art6-p1-f , ex:art6-p1-final .
+
+ex:art6-p1-a a gdprkg:Point ; rdfs:label "Article 6(1)(a)"@en ;
+    oa:start 100 ;
+    oa:end   219 .
+ex:art6-p1-b a gdprkg:Point ; rdfs:label "Article 6(1)(b)"@en ;
+    oa:start 220 ;
+    oa:end   412 .
+ex:art6-p1-c a gdprkg:Point ; rdfs:label "Article 6(1)(c)"@en ;
+    oa:start 413 ;
+    oa:end   515 .
+ex:art6-p1-d a gdprkg:Point ; rdfs:label "Article 6(1)(d)"@en ;
+    oa:start 516 ;
+    oa:end   633 .
+ex:art6-p1-e a gdprkg:Point ; rdfs:label "Article 6(1)(e)"@en ;
+    oa:start 634 ;
+    oa:end   793 .
+ex:art6-p1-f a gdprkg:Point ; rdfs:label "Article 6(1)(f)"@en ;
+    oa:start 794 ;
+    oa:end   1120 .
+
+ex:art6-p1-final a gdprkg:Point ; rdfs:label "Article 6(1), final subparagraph"@en ;
+
+    oa:start 1121 ;
+    oa:end   1255 .
+
+ex:art6-p2 a gdprkg:Paragraph ; rdfs:label "Article 6(2)"@en ;
+    oa:start 1256 ;
+    oa:end   1669 .
+
+ex:art6-p3 a gdprkg:Paragraph ; rdfs:label "Article 6(3)"@en ;
+    oa:start 1670 ;
+    oa:end   2865 .
+
+ex:art6-p4 a gdprkg:Paragraph ; rdfs:label "Article 6(4)"@en ;
+    oa:start 2866 ;
+    oa:end   4083 ;
+
+    rdfs:comment "Not modelled in this release."@en .
+
+ex:ref-union-ms-law a gdprkg:ReferencedProvision ;
+    rdfs:label "Union or Member State law (external legal basis referenced by Art 6(3); not a GDPR provision)"@en .
+
+ex:prov-art6 a gdprkg:ProvenanceRecord ; rdfs:label "Provenance: Art-6 initial mapping (draft)"@en ;
+    prov:wasGeneratedBy ex:act-art6-mapping ;
+    prov:wasAttributedTo ex:modeller .
+ex:act-art6-mapping a gdprkg:MappingReviewActivity ; rdfs:label "Art-6 extraction/mapping activity"@en ;
+    prov:wasAssociatedWith ex:modeller .
+ex:modeller a gdprkg:Reviewer ; rdfs:label "Knowledge-graph modeller (pending legal review)"@en .
+
+ex:cond-6-1-f-balancing a gdprkg:Condition ;
+    rdfs:label "the legitimate interests are not overridden by the interests or fundamental rights and freedoms of the data subject (in particular where the data subject is a child)"@en ;
+    gdprkg:groundedIn ex:art6-p1-f .
+
+ex:exc-6-1-f-public-authority a gdprkg:Exception ;
+    rdfs:label "point (f) does not apply to processing carried out by public authorities in the performance of their tasks (Art 6(1), final subparagraph)"@en ;
+    gdprkg:groundedIn ex:art6-p1-final .
+
+ex:cond-6-3-basis-in-union-or-ms-law a gdprkg:Condition ;
+    rdfs:label "the basis for the processing is laid down in Union law or Member State law to which the controller is subject (Art 6(3))"@en ;
+    gdprkg:groundedIn ex:art6-p3 ;
+    gdprkg:referencesProvision ex:ref-union-ms-law .
+
+ex:basis-consent a gdprkg:LegalBasisConsent , eugdpr:A6-1-a ;
+    rdfs:label "Lawful basis: consent (Art 6(1)(a))"@en ;
+    gdprkg:groundedIn ex:art6-p1-a ;
+    gdprkg:hasProvenance ex:prov-art6 ; gdprkg:reviewStatus "draft" .
+
+ex:basis-contract a gdprkg:LegalBasisContract , eugdpr:A6-1-b ;
+    rdfs:label "Lawful basis: performance of a contract (Art 6(1)(b))"@en ;
+    gdprkg:groundedIn ex:art6-p1-b ;
+    gdprkg:hasProvenance ex:prov-art6 ; gdprkg:reviewStatus "draft" .
+
+ex:basis-legal-obligation a gdprkg:LegalBasisLegalObligation , eugdpr:A6-1-c ;
+    rdfs:label "Lawful basis: compliance with a legal obligation (Art 6(1)(c))"@en ;
+    gdprkg:groundedIn ex:art6-p1-c ;
+    gdprkg:appliesIf ex:cond-6-3-basis-in-union-or-ms-law ;
+    gdprkg:hasProvenance ex:prov-art6 ; gdprkg:reviewStatus "draft" .
+
+ex:basis-vital-interests a gdprkg:LegalBasisVitalInterests , eugdpr:A6-1-d ;
+    rdfs:label "Lawful basis: vital interests (Art 6(1)(d))"@en ;
+    gdprkg:groundedIn ex:art6-p1-d ;
+    gdprkg:hasProvenance ex:prov-art6 ; gdprkg:reviewStatus "draft" .
+
+ex:basis-public-task a gdprkg:LegalBasisPublicInterest , eugdpr:A6-1-e ;
+    rdfs:label "Lawful basis: public interest / official authority (Art 6(1)(e))"@en ;
+    gdprkg:groundedIn ex:art6-p1-e ;
+    gdprkg:appliesIf ex:cond-6-3-basis-in-union-or-ms-law ;
+    gdprkg:hasProvenance ex:prov-art6 ; gdprkg:reviewStatus "draft" .
+
+ex:basis-legitimate-interests a gdprkg:LegalBasisLegitimateInterests , eugdpr:A6-1-f ;
+    rdfs:label "Lawful basis: legitimate interests (Art 6(1)(f))"@en ;
+    gdprkg:groundedIn ex:art6-p1-f ;
+    gdprkg:appliesIf ex:cond-6-1-f-balancing ;
+    gdprkg:hasException ex:exc-6-1-f-public-authority ;
+    gdprkg:hasProvenance ex:prov-art6 ; gdprkg:reviewStatus "draft" .

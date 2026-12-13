@@ -1,0 +1,9 @@
+# CQ-A7b: Which obligations inform the data subject of the rights listed in 13(2)(b)?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?obligation
+WHERE {
+  ?obligation a gdprkg:Obligation ;
+              gdprkg:groundedIn <https://w3id.org/gdprkg/data#art13-p2-b> .
+}
+ORDER BY ?obligation

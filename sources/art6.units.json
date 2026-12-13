@@ -1,0 +1,171 @@
+{
+  "article": 6,
+  "char_length": 4083,
+  "sha256": "de13c931141cc22da863f374e9ad42deea8aa509b5293f6ffe1700c2d643f805",
+  "source_id": "cellar",
+  "source_url": "http://publications.europa.eu/resource/celex/32016R0679",
+  "title": "Lawfulness of processing",
+  "units": [
+    {
+      "char_end": 1255,
+      "char_start": 0,
+      "kind": "paragraph",
+      "label": "Article 6(1)",
+      "unit_id": "art6-p1"
+    },
+    {
+      "char_end": 99,
+      "char_start": 0,
+      "kind": "subparagraph",
+      "label": "Article 6(1), subparagraph 1",
+      "unit_id": "art6-p1-sub1"
+    },
+    {
+      "char_end": 219,
+      "char_start": 100,
+      "kind": "point",
+      "label": "Article 6(1)(a)",
+      "unit_id": "art6-p1-a"
+    },
+    {
+      "char_end": 412,
+      "char_start": 220,
+      "kind": "point",
+      "label": "Article 6(1)(b)",
+      "unit_id": "art6-p1-b"
+    },
+    {
+      "char_end": 515,
+      "char_start": 413,
+      "kind": "point",
+      "label": "Article 6(1)(c)",
+      "unit_id": "art6-p1-c"
+    },
+    {
+      "char_end": 633,
+      "char_start": 516,
+      "kind": "point",
+      "label": "Article 6(1)(d)",
+      "unit_id": "art6-p1-d"
+    },
+    {
+      "char_end": 793,
+      "char_start": 634,
+      "kind": "point",
+      "label": "Article 6(1)(e)",
+      "unit_id": "art6-p1-e"
+    },
+    {
+      "char_end": 1120,
+      "char_start": 794,
+      "kind": "point",
+      "label": "Article 6(1)(f)",
+      "unit_id": "art6-p1-f"
+    },
+    {
+      "char_end": 1255,
+      "char_start": 1121,
+      "kind": "subparagraph",
+      "label": "Article 6(1), subparagraph 2",
+      "unit_id": "art6-p1-sub2"
+    },
+    {
+      "char_end": 1669,
+      "char_start": 1256,
+      "kind": "subparagraph",
+      "label": "Article 6(2), subparagraph 1",
+      "unit_id": "art6-p2-sub1"
+    },
+    {
+      "char_end": 1669,
+      "char_start": 1256,
+      "kind": "paragraph",
+      "label": "Article 6(2)",
+      "unit_id": "art6-p2"
+    },
+    {
+      "char_end": 2865,
+      "char_start": 1670,
+      "kind": "paragraph",
+      "label": "Article 6(3)",
+      "unit_id": "art6-p3"
+    },
+    {
+      "char_end": 1772,
+      "char_start": 1670,
+      "kind": "subparagraph",
+      "label": "Article 6(3), subparagraph 1",
+      "unit_id": "art6-p3-sub1"
+    },
+    {
+      "char_end": 1790,
+      "char_start": 1773,
+      "kind": "point",
+      "label": "Article 6(3)(a)",
+      "unit_id": "art6-p3-a"
+    },
+    {
+      "char_end": 1847,
+      "char_start": 1791,
+      "kind": "point",
+      "label": "Article 6(3)(b)",
+      "unit_id": "art6-p3-b"
+    },
+    {
+      "char_end": 2865,
+      "char_start": 1848,
+      "kind": "subparagraph",
+      "label": "Article 6(3), subparagraph 2",
+      "unit_id": "art6-p3-sub2"
+    },
+    {
+      "char_end": 4083,
+      "char_start": 2866,
+      "kind": "paragraph",
+      "label": "Article 6(4)",
+      "unit_id": "art6-p4"
+    },
+    {
+      "char_end": 3380,
+      "char_start": 2866,
+      "kind": "subparagraph",
+      "label": "Article 6(4), subparagraph 1",
+      "unit_id": "art6-p4-sub1"
+    },
+    {
+      "char_end": 3515,
+      "char_start": 3381,
+      "kind": "point",
+      "label": "Article 6(4)(a)",
+      "unit_id": "art6-p4-a"
+    },
+    {
+      "char_end": 3662,
+      "char_start": 3516,
+      "kind": "point",
+      "label": "Article 6(4)(b)",
+      "unit_id": "art6-p4-b"
+    },
+    {
+      "char_end": 3904,
+      "char_start": 3663,
+      "kind": "point",
+      "label": "Article 6(4)(c)",
+      "unit_id": "art6-p4-c"
+    },
+    {
+      "char_end": 3988,
+      "char_start": 3905,
+      "kind": "point",
+      "label": "Article 6(4)(d)",
+      "unit_id": "art6-p4-d"
+    },
+    {
+      "char_end": 4083,
+      "char_start": 3989,
+      "kind": "point",
+      "label": "Article 6(4)(e)",
+      "unit_id": "art6-p4-e"
+    }
+  ]
+}

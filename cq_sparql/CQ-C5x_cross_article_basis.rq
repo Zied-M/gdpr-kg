@@ -1,0 +1,9 @@
+# CQ-C5x: Which obligations and norms across different articles touch the same lawful basis?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+SELECT ?basis ?sharedProvision ?crossArticleNorm
+WHERE {
+  ?basis a gdprkg:LegalBasis ;
+         gdprkg:groundedIn ?sharedProvision .
+  ?crossArticleNorm gdprkg:referencesProvision ?sharedProvision .
+}
+ORDER BY ?basis ?crossArticleNorm

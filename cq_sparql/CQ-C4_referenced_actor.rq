@@ -1,0 +1,12 @@
+# CQ-C4: For an obligation that references a specific third party, can that party be identified and typed?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?obligation ?referencedActor ?actorType ?bearer
+WHERE {
+  ?obligation a gdprkg:Obligation ;
+              gdprkg:referencesActor ?referencedActor ;
+              gdprkg:imposesObligationOn ?bearer .
+  ?referencedActor a ?actorType .
+  FILTER(?actorType != gdprkg:Actor)
+}
+ORDER BY ?obligation

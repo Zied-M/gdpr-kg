@@ -1,0 +1,199 @@
+@prefix gdprkg:  <https://w3id.org/gdprkg#> .
+@prefix ex:      <https://w3id.org/gdprkg/data#> .
+@prefix eli:     <http://data.europa.eu/eli/ontology#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix oa:      <http://www.w3.org/ns/oa#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/gdprkg/data/art46>
+    a owl:Ontology ;
+    rdfs:label "GDPR Article 46 instance graph (ABox)"@en ;
+    owl:versionInfo "0.1.0 (draft; reviewStatus=draft on every primary normative unit)" ;
+    rdfs:comment "Pilot instantiation of GDPR Article 46 against the gdprkg TBox. The project's first applicability-GATING unit: 46(1) is a Permission whose availability is switched off by an Art 45(3) adequacy decision (gdprkg:notApplicableIf, first ABox use anywhere) and conditioned on two necessary Conditions. 46(2)(a)-(f) and 46(3)(a)-(b) are eight gdprkg:TransferMechanism nodes, one per lettered Point, each providesSafeguard the canonical ex:concept-safeguard. 46(4) is one Obligation borne by the supervisory authority, the first non-controller bearer in the project. 46(5) is transitional law and yields no normative unit. reviewStatus=draft throughout."@en ;
+    owl:imports <https://w3id.org/gdprkg> .
+
+ex:gdpr a gdprkg:Regulation ;
+    rdfs:label "Regulation (EU) 2016/679 (GDPR)"@en ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/oj> ;
+    gdprkg:hasArticle ex:art46 .
+
+ex:art46 a gdprkg:Article ;
+    rdfs:label "Article 46"@en ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/art_46> ;
+    gdprkg:workingTextSource "https://gdpr-info.eu/art-46-gdpr/"^^xsd:anyURI ;
+    gdprkg:hasParagraph ex:art46-p1 , ex:art46-p2 , ex:art46-p3 , ex:art46-p4 , ex:art46-p5 .
+
+ex:art46-p1 a gdprkg:Paragraph ; rdfs:label "Article 46(1)"@en ;
+    oa:start 0 ;
+    oa:end   352 .
+
+ex:art46-p2 a gdprkg:Paragraph ; rdfs:label "Article 46(2)"@en ;
+    oa:start 353 ;
+    oa:end   1451 ;
+    gdprkg:hasPoint ex:art46-p2-a , ex:art46-p2-b , ex:art46-p2-c ,
+                    ex:art46-p2-d , ex:art46-p2-e , ex:art46-p2-f .
+
+ex:art46-p2-a a gdprkg:Point ; rdfs:label "Article 46(2)(a)"@en ;
+    oa:start 510 ;
+    oa:end   596 .
+ex:art46-p2-b a gdprkg:Point ; rdfs:label "Article 46(2)(b)"@en ;
+    oa:start 597 ;
+    oa:end   655 .
+ex:art46-p2-c a gdprkg:Point ; rdfs:label "Article 46(2)(c)"@en ;
+    oa:start 656 ;
+    oa:end   793 .
+ex:art46-p2-d a gdprkg:Point ; rdfs:label "Article 46(2)(d)"@en ;
+    oa:start 794 ;
+    oa:end   964 .
+ex:art46-p2-e a gdprkg:Point ; rdfs:label "Article 46(2)(e)"@en ;
+    oa:start 965 ;
+    oa:end   1205 .
+ex:art46-p2-f a gdprkg:Point ; rdfs:label "Article 46(2)(f)"@en ;
+    oa:start 1206 ;
+    oa:end   1451 .
+
+ex:art46-p3 a gdprkg:Paragraph ; rdfs:label "Article 46(3)"@en ;
+    oa:start 1452 ;
+    oa:end   1968 ;
+    gdprkg:hasPoint ex:art46-p3-a , ex:art46-p3-b .
+
+ex:art46-p3-a a gdprkg:Point ; rdfs:label "Article 46(3)(a)"@en ;
+    oa:start 1625 ;
+    oa:end   1807 .
+ex:art46-p3-b a gdprkg:Point ; rdfs:label "Article 46(3)(b)"@en ;
+    oa:start 1808 ;
+    oa:end   1968 .
+
+ex:art46-p4 a gdprkg:Paragraph ; rdfs:label "Article 46(4)"@en ;
+    oa:start 1969 ;
+    oa:end   2118 .
+
+ex:art46-p5 a gdprkg:Paragraph ; rdfs:label "Article 46(5)"@en ;
+    oa:start 2119 ;
+    oa:end   2574 ;
+    skos:scopeNote "Transitional provision citing Directive 95/46/EC Article 26(2) and 26(4), an instrument outside the GDPR. No ReferencedProvision placeholder, no rdfs:seeAlso target and no normative unit is generated for it; it is recorded as text only, as a deliberate non-coverage."@en .
+
+ex:ref-art45-3 a gdprkg:ReferencedProvision ;
+    rdfs:label "Article 45(3) (adequacy decision; referenced, out of scope)"@en .
+
+ex:ref-art93-2 a gdprkg:ReferencedProvision ;
+    rdfs:label "Article 93(2) (examination procedure; referenced, out of scope)"@en .
+
+ex:ref-art40 a gdprkg:ReferencedProvision ;
+    rdfs:label "Article 40 (codes of conduct; referenced, out of scope)"@en .
+ex:ref-art42 a gdprkg:ReferencedProvision ;
+    rdfs:label "Article 42 (certification; referenced, out of scope)"@en .
+ex:ref-art63 a gdprkg:ReferencedProvision ;
+    rdfs:label "Article 63 (consistency mechanism; referenced, out of scope)"@en .
+
+ex:prov-art46 a gdprkg:ProvenanceRecord ; rdfs:label "Provenance: Art-46 initial mapping (draft)"@en ;
+    prov:wasGeneratedBy ex:act-art46-mapping ;
+    prov:wasAttributedTo ex:modeller .
+ex:act-art46-mapping a gdprkg:MappingReviewActivity ; rdfs:label "Art-46 extraction/mapping activity"@en ;
+    prov:wasAssociatedWith ex:modeller .
+ex:modeller a gdprkg:Reviewer ; rdfs:label "Knowledge-graph modeller (pending legal review)"@en .
+
+ex:actor-controller a gdprkg:Controller ;
+    rdfs:label "Controller"@en .
+ex:actor-supervisory-authority a gdprkg:Actor_SupervisoryAuthority ;
+    rdfs:label "Supervisory authority"@en .
+ex:actor-processor a gdprkg:Processor ;
+    rdfs:label "Processor"@en ;
+
+    rdfs:comment "46(1) permits 'a controller or processor' to transfer: the addressee is disjunctive and both are permitted, so the 46(1) Permission carries two grantsPermissionTo edges."@en .
+
+ex:concept-safeguard a gdprkg:Safeguard .
+
+ex:cond-46-1-safeguards-provided a gdprkg:Condition ;
+    rdfs:label "the controller or processor has provided appropriate safeguards"@en ;
+    gdprkg:groundedIn ex:art46-p1 .
+
+ex:cond-46-1-enforceable-rights-remedies a gdprkg:Condition ;
+    rdfs:label "enforceable data subject rights and effective legal remedies for data subjects are available"@en ;
+    gdprkg:groundedIn ex:art46-p1 .
+
+ex:cond-46-1-adequacy-decision-exists a gdprkg:Condition ;
+    rdfs:label "an adequacy decision under Article 45(3) exists for the third country, territory or international organisation"@en ;
+    gdprkg:groundedIn ex:art46-p1 ;
+    gdprkg:referencesProvision ex:ref-art45-3 .
+
+ex:cond-46-4-authorisation-cases a gdprkg:Condition ;
+    rdfs:label "the case is one referred to in paragraph 3 (a transfer requiring authorisation from the competent supervisory authority)"@en ;
+    gdprkg:groundedIn ex:art46-p4 .
+
+ex:mech-46-2-a a gdprkg:TransferMechanism ;
+    rdfs:label "A legally binding and enforceable instrument between public authorities or bodies (Art 46(2)(a))"@en ;
+    gdprkg:groundedIn ex:art46-p2-a ;
+    gdprkg:providesSafeguard ex:concept-safeguard ;
+    gdprkg:hasProvenance ex:prov-art46 ; gdprkg:reviewStatus "draft" .
+
+ex:mech-46-2-b a gdprkg:TransferMechanism ;
+    rdfs:label "Binding corporate rules in accordance with Article 47 (Art 46(2)(b))"@en ;
+    gdprkg:groundedIn ex:art46-p2-b ;
+    gdprkg:providesSafeguard ex:concept-safeguard ;
+    rdfs:seeAlso ex:ref-art47 ;
+    gdprkg:hasProvenance ex:prov-art46 ; gdprkg:reviewStatus "draft" .
+
+ex:mech-46-2-c a gdprkg:TransferMechanism ;
+    rdfs:label "Standard data protection clauses adopted by the Commission (Art 46(2)(c))"@en ;
+    gdprkg:groundedIn ex:art46-p2-c ;
+    gdprkg:providesSafeguard ex:concept-safeguard ;
+    rdfs:seeAlso ex:ref-art93-2 ;
+    gdprkg:hasProvenance ex:prov-art46 ; gdprkg:reviewStatus "draft" .
+
+ex:mech-46-2-d a gdprkg:TransferMechanism ;
+    rdfs:label "Standard data protection clauses adopted by a supervisory authority and approved by the Commission (Art 46(2)(d))"@en ;
+    gdprkg:groundedIn ex:art46-p2-d ;
+    gdprkg:providesSafeguard ex:concept-safeguard ;
+    rdfs:seeAlso ex:ref-art93-2 ;
+    gdprkg:hasProvenance ex:prov-art46 ; gdprkg:reviewStatus "draft" .
+
+ex:mech-46-2-e a gdprkg:TransferMechanism ;
+    rdfs:label "An approved code of conduct pursuant to Article 40, together with binding and enforceable commitments of the controller or processor in the third country (Art 46(2)(e))"@en ;
+    gdprkg:groundedIn ex:art46-p2-e ;
+    gdprkg:providesSafeguard ex:concept-safeguard ;
+    rdfs:seeAlso ex:ref-art40 ;
+    gdprkg:hasProvenance ex:prov-art46 ; gdprkg:reviewStatus "draft" .
+
+ex:mech-46-2-f a gdprkg:TransferMechanism ;
+    rdfs:label "An approved certification mechanism pursuant to Article 42, together with binding and enforceable commitments of the controller or processor in the third country (Art 46(2)(f))"@en ;
+    gdprkg:groundedIn ex:art46-p2-f ;
+    gdprkg:providesSafeguard ex:concept-safeguard ;
+    rdfs:seeAlso ex:ref-art42 ;
+    gdprkg:hasProvenance ex:prov-art46 ; gdprkg:reviewStatus "draft" .
+
+ex:mech-46-3-a a gdprkg:TransferMechanism ;
+    rdfs:label "Contractual clauses between the controller or processor and the controller, processor or recipient in the third country or international organisation (Art 46(3)(a)): AUTHORISATION REQUIRED"@en ;
+    gdprkg:groundedIn ex:art46-p3-a ;
+    gdprkg:providesSafeguard ex:concept-safeguard ;
+    gdprkg:hasProvenance ex:prov-art46 ; gdprkg:reviewStatus "draft" .
+
+ex:mech-46-3-b a gdprkg:TransferMechanism ;
+    rdfs:label "Provisions inserted into administrative arrangements between public authorities or bodies which include enforceable and effective data subject rights (Art 46(3)(b)): AUTHORISATION REQUIRED"@en ;
+    gdprkg:groundedIn ex:art46-p3-b ;
+    gdprkg:providesSafeguard ex:concept-safeguard ;
+    gdprkg:hasProvenance ex:prov-art46 ; gdprkg:reviewStatus "draft" .
+
+ex:perm-46-1-transfer a gdprkg:Permission ;
+    rdfs:label "May transfer personal data to a third country or an international organisation, only if appropriate safeguards have been provided and enforceable data subject rights and effective legal remedies are available (Art 46(1))"@en ;
+    gdprkg:groundedIn ex:art46-p1 ;
+
+    gdprkg:grantsPermissionTo ex:actor-controller , ex:actor-processor ;
+
+    gdprkg:appliesIf ex:cond-46-1-safeguards-provided ,
+                     ex:cond-46-1-enforceable-rights-remedies ;
+
+    gdprkg:notApplicableIf ex:cond-46-1-adequacy-decision-exists ;
+    gdprkg:hasProvenance ex:prov-art46 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-46-4-consistency-mechanism a gdprkg:Obligation ;
+    rdfs:label "Apply the consistency mechanism referred to in Article 63 in the cases referred to in paragraph 3"@en ;
+    gdprkg:groundedIn ex:art46-p4 ;
+    gdprkg:imposesObligationOn ex:actor-supervisory-authority ;
+    gdprkg:appliesIf ex:cond-46-4-authorisation-cases ;
+    gdprkg:referencesProvision ex:ref-art63 ;
+    gdprkg:hasProvenance ex:prov-art46 ; gdprkg:reviewStatus "draft" .

@@ -1,0 +1,9 @@
+# CQ-A1: Which information items must a controller provide when personal data are collected from the data subject, and to which Point is each grounded?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+SELECT ?obligation ?provision (STR(?label) AS ?text)
+WHERE {
+  ?obligation a gdprkg:Obligation ;
+              gdprkg:groundedIn ?provision .
+  OPTIONAL { ?obligation rdfs:label ?label }
+}
+ORDER BY ?provision ?obligation

@@ -1,0 +1,8 @@
+# CQ-B1: Which lawful bases permit processing of personal data?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+SELECT ?basis ?point
+WHERE {
+  ?basis a gdprkg:LegalBasis ;
+         gdprkg:groundedIn ?point .
+}
+ORDER BY ?point

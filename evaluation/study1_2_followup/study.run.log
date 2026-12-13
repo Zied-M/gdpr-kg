@@ -1,0 +1,253 @@
+[  1/250] seg00150 r1 art14 text:2calls graph:4calls | elapsed 0.8m
+[  2/250] seg00667 r1 art14 text:2calls graph:2calls | elapsed 1.4m
+[  3/250] seg04286 r1 art14 text:2calls graph:4calls | elapsed 2.2m
+[  4/250] seg02688 r1 art14 text:2calls graph:2calls | elapsed 2.7m
+[  5/250] seg08657 r1 art14 text:2calls graph:3calls | elapsed 3.3m
+[  6/250] seg04850 r1 art14 text:3calls graph:3calls | elapsed 3.8m
+[  7/250] seg07670 r1 art14 text:2calls graph:4calls | elapsed 4.5m
+[  8/250] seg07905 r1 art14 text:3calls graph:3calls | elapsed 5.3m
+[  9/250] seg00902 r1 art14 text:2calls graph:2calls | elapsed 5.8m
+[ 10/250] seg07294 r1 art14 text:2calls graph:4calls | elapsed 6.5m
+[ 11/250] seg07999 r1 art14 text:2calls graph:3calls | elapsed 7.6m
+[ 12/250] seg08939 r1 art14 text:2calls graph:4calls | elapsed 8.4m
+[ 13/250] seg01701 r1 art14 text:7calls graph:2calls | elapsed 9.0m
+[ 14/250] seg05179 r1 art14 text:2calls graph:3calls | elapsed 9.8m
+[ 15/250] seg03299 r1 art14 text:2calls graph:4calls | elapsed 10.6m
+[ 16/250] seg06636 r1 art14 text:2calls graph:2calls | elapsed 11.2m
+[ 17/250] seg05649 r1 art14 text:2calls graph:2calls | elapsed 11.7m
+[ 18/250] seg07153 r1 art14 text:2calls graph:2calls | elapsed 12.4m
+[ 19/250] seg01607 r1 art14 text:2calls graph:4calls | elapsed 13.1m
+[ 20/250] seg08798 r1 art14 text:2calls graph:2calls | elapsed 13.7m
+[ 21/250] seg00432 r1 art14 text:4calls graph:3calls | elapsed 14.4m
+[ 22/250] seg00291 r1 art14 text:6calls graph:3calls | elapsed 15.2m
+[ 23/250] seg00009 r1 art14 text:2calls graph:2calls | elapsed 15.8m
+[ 24/250] seg05132 r1 art14 text:2calls graph:4calls | elapsed 16.6m
+[ 25/250] seg03816 r1 art14 text:2calls graph:2calls | elapsed 17.1m
+[ 26/250] seg02124 r1 art14 text:2calls graph:5calls | elapsed 17.9m
+[ 27/250] seg03910 r1 art14 text:2calls graph:4calls | elapsed 18.8m
+[ 28/250] seg02406 r1 art14 text:4calls graph:2calls | elapsed 19.4m
+[ 29/250] seg05461 r1 art14 text:2calls graph:2calls | elapsed 20.0m
+[ 30/250] seg07717 r1 art14 text:2calls graph:2calls | elapsed 20.6m
+[ 31/250] seg03487 r1 art14 text:2calls graph:2calls | elapsed 21.1m
+[ 32/250] seg06730 r1 art14 text:2calls graph:2calls | elapsed 21.8m
+[ 33/250] seg01748 r1 art14 text:2calls graph:4calls | elapsed 22.5m
+[ 34/250] seg05790 r1 art14 text:2calls graph:9calls | elapsed 24.0m
+[ 35/250] seg00056 r1 art14 text:2calls graph:3calls | elapsed 24.6m
+[ 36/250] seg03064 r1 art14 text:2calls graph:3calls | elapsed 25.3m
+[ 37/250] seg04944 r1 art14 text:2calls graph:2calls | elapsed 26.0m
+[ 38/250] seg04756 r1 art14 text:2calls graph:5calls | elapsed 26.6m
+[ 39/250] seg01513 r1 art14 text:1calls graph:3calls | elapsed 27.3m
+[ 40/250] seg04051 r1 art14 text:2calls graph:4calls | elapsed 28.1m
+[ 41/250] seg04239 r1 art14 text:2calls graph:2calls | elapsed 28.7m
+[ 42/250] seg04991 r1 art14 text:2calls graph:2calls | elapsed 29.2m
+[ 43/250] seg02594 r1 art14 text:5calls graph:3calls | elapsed 29.9m
+[ 44/250] seg08751 r1 art14 text:2calls graph:5calls | elapsed 30.8m
+[ 45/250] seg01889 r1 art14 text:3calls graph:8calls | elapsed 31.9m
+[ 46/250] seg04004 r1 art14 text:2calls graph:3calls | elapsed 32.8m
+[ 47/250] seg01842 r1 art14 text:2calls graph:3calls | elapsed 33.6m
+[ 48/250] seg00714 r1 art14 text:2calls graph:2calls | elapsed 34.2m
+[ 49/250] seg01654 r1 art14 text:2calls graph:5calls | elapsed 35.0m
+[ 50/250] seg05931 r1 art14 text:2calls graph:4calls | elapsed 35.7m
+[ 51/250] seg07576 r1 art14 text:2calls graph:2calls | elapsed 36.4m
+[ 52/250] seg00103 r1 art14 text:2calls graph:3calls | elapsed 37.3m
+[ 53/250] seg04662 r1 art14 text:2calls graph:4calls | elapsed 38.0m
+[ 54/250] seg03111 r1 art14 text:4calls graph:2calls | elapsed 38.7m
+[ 55/250] seg03581 r1 art14 text:4calls graph:3calls | elapsed 39.5m
+[ 56/250] seg05743 r1 art14 text:2calls graph:2calls | elapsed 40.2m
+[ 57/250] seg03769 r1 art14 text:2calls graph:2calls | elapsed 40.8m
+[ 58/250] seg08563 r1 art14 text:2calls graph:1calls | elapsed 41.4m
+[ 59/250] seg03957 r1 art14 text:2calls graph:4calls | elapsed 42.5m
+[ 60/250] seg03675 r1 art14 text:2calls graph:3calls | elapsed 43.1m
+[ 61/250] seg03346 r1 art14 text:2calls graph:4calls | elapsed 43.8m
+[ 62/250] seg05367 r1 art14 text:2calls graph:2calls | elapsed 44.4m
+[ 63/250] seg03440 r1 art14 text:3calls graph:2calls | elapsed 45.1m
+[ 64/250] seg00761 r1 art14 text:2calls graph:2calls | elapsed 45.7m
+[ 65/250] seg05038 r1 art14 text:2calls graph:2calls | elapsed 46.2m
+[ 66/250] seg08422 r1 art14 text:2calls graph:4calls | elapsed 47.2m
+[ 67/250] seg05837 r1 art14 text:2calls graph:4calls | elapsed 48.1m
+[ 68/250] seg02171 r1 art14 text:2calls graph:4calls | elapsed 48.9m
+[ 69/250] seg08375 r1 art14 text:2calls graph:3calls | elapsed 49.9m
+[ 70/250] seg00949 r1 art14 text:2calls graph:3calls | elapsed 50.7m
+[ 71/250] seg07952 r1 art14 text:2calls graph:3calls | elapsed 51.3m
+[ 72/250] seg05226 r1 art14 text:3calls graph:3calls | elapsed 52.2m
+[ 73/250] seg07811 r1 art14 text:3calls graph:5calls | elapsed 53.0m
+[ 74/250] seg02030 r1 art14 text:2calls graph:2calls | elapsed 53.5m
+[ 75/250] seg08328 r1 art14 text:2calls graph:5calls | elapsed 54.6m
+[ 76/250] seg07482 r1 art14 text:2calls graph:2calls | elapsed 55.3m
+[ 77/250] seg02077 r1 art14 text:3calls graph:3calls | elapsed 55.8m
+[ 78/250] seg07529 r1 art14 text:3calls graph:3calls | elapsed 56.5m
+[ 79/250] seg00573 r1 art14 text:2calls graph:2calls | elapsed 57.2m
+[ 80/250] seg05555 r1 art14 text:2calls graph:2calls | elapsed 57.7m
+[ 81/250] seg08892 r1 art14 text:2calls graph:4calls | elapsed 58.5m
+[ 82/250] seg01372 r1 art14 text:2calls graph:3calls | elapsed 59.1m
+[ 83/250] seg04427 r1 art14 text:2calls graph:2calls | elapsed 59.7m
+[ 84/250] seg08234 r1 art14 text:2calls graph:2calls | elapsed 60.3m
+[ 85/250] seg08187 r1 art14 text:2calls graph:2calls | elapsed 60.7m
+[ 86/250] seg01043 r1 art14 text:2calls graph:5calls | elapsed 62.0m
+[ 87/250] seg06683 r1 art14 text:2calls graph:2calls | elapsed 62.5m
+[ 88/250] seg02218 r1 art14 text:2calls graph:2calls | elapsed 63.0m
+[ 89/250] seg04098 r1 art14 text:2calls graph:2calls | elapsed 63.6m
+[ 90/250] seg06871 r1 art14 text:2calls graph:1calls | elapsed 64.3m
+[ 91/250] seg00808 r1 art14 text:2calls graph:3calls | elapsed 64.9m
+[ 92/250] seg02500 r1 art14 text:3calls graph:3calls | elapsed 65.6m
+[ 93/250] seg02970 r1 art14 text:2calls graph:2calls | elapsed 66.2m
+[ 94/250] seg05414 r1 art14 text:2calls graph:2calls | elapsed 66.8m
+[ 95/250] seg07435 r1 art14 text:2calls graph:5calls | elapsed 67.8m
+[ 96/250] seg02829 r1 art14 text:2calls graph:2calls | elapsed 68.5m
+[ 97/250] seg07059 r1 art14 text:2calls graph:2calls | elapsed 69.1m
+[ 98/250] seg01278 r1 art14 text:2calls graph:2calls | elapsed 69.5m
+[ 99/250] seg06495 r1 art14 text:2calls graph:3calls | elapsed 70.5m
+[100/250] seg00338 r1 art14 text:2calls graph:4calls | elapsed 71.3m
+[101/250] seg07763 r1 art13 text:3calls graph:3calls | elapsed 71.9m
+[102/250] seg08092 r1 art13 text:2calls graph:7calls | elapsed 72.7m
+[103/250] seg07951 r1 art13 text:2calls graph:3calls | elapsed 73.4m
+[104/250] seg06729 r1 art13 text:1calls graph:4calls | elapsed 74.0m
+[105/250] seg02922 r1 art13 text:4calls graph:5calls | elapsed 74.9m
+[106/250] seg02969 r1 art13 text:3calls graph:6calls | elapsed 75.8m
+[107/250] seg03486 r1 art13 text:3calls graph:3calls | elapsed 76.7m
+[108/250] seg03110 r1 art13 text:2calls graph:2calls | elapsed 77.5m
+[109/250] seg03768 r1 art13 text:4calls graph:5calls | elapsed 78.3m
+[110/250] seg00525 r1 art13 text:2calls graph:2calls | elapsed 78.7m
+[111/250] seg06964 r1 art13 text:1calls graph:4calls | elapsed 79.4m
+[112/250] seg05366 r1 art13 text:2calls graph:4calls | elapsed 80.3m
+[113/250] seg00384 r1 art13 text:2calls graph:6calls | elapsed 81.0m
+[114/250] seg08280 r1 art13 text:1calls graph:5calls | elapsed 81.8m
+[115/250] seg02499 r1 art13 text:3calls graph:4calls | elapsed 82.7m
+[116/250] seg06165 r1 art13 text:2calls graph:3calls | elapsed 83.3m
+[117/250] seg00243 r1 art13 text:3calls graph:5calls | elapsed 84.1m
+[118/250] seg08656 r1 art13 text:5calls graph:4calls | elapsed 85.0m
+[119/250] seg06118 r1 art13 text:1calls graph:3calls | elapsed 85.6m
+[120/250] seg04802 r1 art13 text:3calls graph:4calls | elapsed 86.7m
+[121/250] seg04990 r1 art13 text:2calls graph:3calls | elapsed 87.2m
+[122/250] seg03298 r1 art13 text:2calls graph:6calls | elapsed 88.1m
+[123/250] seg00478 r1 art13 text:1calls graph:1calls | elapsed 88.7m
+[124/250] seg07857 r1 art13 text:6calls graph:5calls | elapsed 89.6m
+[125/250] seg04238 r1 art13 text:1calls graph:4calls | elapsed 90.6m
+[126/250] seg01371 r1 art13 text:7calls graph:4calls | elapsed 91.6m
+[127/250] seg00572 r1 art13 text:1calls graph:5calls | elapsed 92.3m
+[128/250] seg02405 r1 art13 text:1calls graph:4calls | elapsed 92.9m
+[129/250] seg02311 r1 art13 text:3calls graph:4calls | elapsed 93.6m
+[130/250] seg01418 r1 art13 text:3calls graph:5calls | elapsed 94.8m
+[131/250] seg03345 r1 art13 text:3calls graph:3calls | elapsed 95.4m
+[132/250] seg07199 r1 art13 text:3calls graph:4calls | elapsed 96.2m
+[133/250] seg00149 r1 art13 text:3calls graph:6calls | elapsed 96.8m
+[134/250] seg01042 r1 art13 text:3calls graph:3calls | elapsed 97.7m
+[135/250] seg04332 r1 art13 text:4calls graph:4calls | elapsed 98.5m
+[136/250] seg08186 r1 art13 text:3calls graph:5calls | elapsed 99.4m
+[137/250] seg00901 r1 art13 text:4calls graph:4calls | elapsed 100.2m
+[138/250] seg04849 r1 art13 text:2calls graph:4calls | elapsed 100.7m
+[139/250] seg03627 r1 art13 text:2calls graph:4calls | elapsed 101.4m
+[140/250] seg05178 r1 art13 text:2calls graph:3calls | elapsed 102.1m
+[141/250] seg03815 r1 art13 text:3calls graph:5calls | elapsed 103.1m
+[142/250] seg06588 r1 art13 text:4calls graph:4calls | elapsed 103.8m
+[143/250] seg01982 r1 art13 text:3calls graph:3calls | elapsed 104.3m
+[144/250] seg04896 r1 art13 text:3calls graph:5calls | elapsed 105.2m
+[145/250] seg01230 r1 art13 text:1calls graph:5calls | elapsed 106.1m
+[146/250] seg02734 r1 art13 text:3calls graph:6calls | elapsed 106.6m
+[147/250] seg03016 r1 art13 text:4calls graph:5calls | elapsed 107.5m
+[148/250] seg02640 r1 art13 text:3calls graph:6calls | elapsed 108.3m
+[149/250] seg05131 r1 art13 text:1calls graph:4calls | elapsed 109.0m
+[150/250] seg07011 r1 art13 text:2calls graph:5calls | elapsed 110.1m
+[151/250] seg05319 r1 art13 text:4calls graph:5calls | elapsed 110.9m
+[152/250] seg01747 r1 art13 text:3calls graph:5calls | elapsed 111.7m
+[153/250] seg00713 r1 art13 text:2calls graph:3calls | elapsed 112.2m
+[154/250] seg05084 r1 art13 text:3calls graph:5calls | elapsed 113.1m
+[155/250] seg01700 r1 art13 text:1calls graph:3calls | elapsed 113.6m
+[156/250] seg01794 r1 art13 text:2calls graph:3calls | elapsed 114.2m
+[157/250] seg01465 r1 art13 text:2calls graph:5calls | elapsed 114.8m
+[158/250] seg04614 r1 art13 text:1calls graph:5calls | elapsed 115.7m
+[159/250] seg05601 r1 art13 text:2calls graph:5calls | elapsed 116.5m
+[160/250] seg03533 r1 art13 text:1calls graph:5calls | elapsed 117.1m
+[161/250] seg04003 r1 art13 text:2calls graph:4calls | elapsed 118.2m
+[162/250] seg01653 r1 art13 text:2calls graph:5calls | elapsed 119.0m
+[163/250] seg07246 r1 art13 text:3calls graph:5calls | elapsed 119.8m
+[164/250] seg02123 r1 art13 text:3calls graph:5calls | elapsed 121.0m
+[165/250] seg06353 r1 art13 text:3calls graph:3calls | elapsed 121.5m
+[166/250] seg07716 r1 art13 text:2calls graph:5calls | elapsed 122.4m
+[167/250] seg02687 r1 art13 text:3calls graph:3calls | elapsed 123.3m
+[168/250] seg01183 r1 art13 text:3calls graph:5calls | elapsed 124.3m
+[169/250] seg08750 r1 art13 text:3calls graph:3calls | elapsed 124.9m
+[170/250] seg05836 r1 art13 text:3calls graph:5calls | elapsed 125.9m
+[171/250] seg07575 r1 art13 text:3calls graph:5calls | elapsed 126.6m
+[172/250] seg05037 r1 art13 text:2calls graph:5calls | elapsed 127.3m
+[173/250] seg06823 r1 art13 text:1calls graph:5calls | elapsed 128.0m
+[174/250] seg01089 r1 art13 text:2calls graph:4calls | elapsed 128.9m
+[175/250] seg04661 r1 art13 text:2calls graph:4calls | elapsed 129.7m
+[176/250] seg06963 r1 art12 text:5calls graph:3calls | elapsed 130.4m
+[177/250] seg02122 r1 art12 text:3calls graph:3calls | elapsed 131.0m
+[178/250] seg07151 r1 art12 text:3calls graph:5calls | elapsed 131.6m
+[179/250] seg04519 r1 art12 text:3calls graph:5calls | elapsed 132.5m
+[180/250] seg08373 r1 art12 text:2calls graph:3calls | elapsed 132.9m
+[181/250] seg06352 r1 art12 text:2calls graph:2calls | elapsed 133.4m
+[182/250] seg07527 r1 art12 text:3calls graph:3calls | elapsed 133.9m
+[183/250] seg07809 r1 art12 text:4calls graph:6calls | elapsed 134.6m
+[184/250] seg03955 r1 art12 text:3calls graph:4calls | elapsed 135.5m
+[185/250] seg07997 r1 art12 text:3calls graph:5calls | elapsed 136.5m
+[186/250] seg03297 r1 art12 text:3calls graph:4calls | elapsed 137.2m
+[187/250] seg01558 r1 art12 text:3calls graph:4calls | elapsed 137.9m
+[188/250] seg00289 r1 art12 text:3calls graph:3calls | elapsed 138.4m
+[189/250] seg01041 r1 art12 text:3calls graph:4calls | elapsed 139.1m
+[190/250] seg07715 r1 art12 text:3calls graph:4calls | elapsed 139.8m
+[191/250] seg06634 r1 art12 text:3calls graph:4calls | elapsed 140.4m
+[192/250] seg05036 r1 art12 text:3calls graph:4calls | elapsed 141.1m
+[193/250] seg02404 r1 art12 text:3calls graph:3calls | elapsed 141.6m
+[194/250] seg03156 r1 art12 text:3calls graph:3calls | elapsed 142.2m
+[195/250] seg07856 r1 art12 text:3calls graph:5calls | elapsed 142.9m
+[196/250] seg04707 r1 art12 text:2calls graph:3calls | elapsed 143.3m
+[197/250] seg01276 r1 art12 text:2calls graph:3calls | elapsed 143.7m
+[198/250] seg03250 r1 art12 text:3calls graph:5calls | elapsed 144.4m
+[199/250] seg00477 r1 art12 text:3calls graph:4calls | elapsed 145.0m
+[200/250] seg06728 r1 art12 text:3calls graph:3calls | elapsed 145.6m
+[201/250] seg04546 r1 art46 text:3calls graph:3calls | elapsed 145.9m
+[202/250] seg06661 r1 art46 text:3calls graph:3calls | elapsed 146.4m
+[203/250] seg03935 r1 art46 text:3calls graph:3calls | elapsed 146.9m
+[204/250] seg06332 r1 art46 text:3calls graph:3calls | elapsed 147.4m
+[205/250] seg04264 r1 art46 text:3calls graph:3calls | elapsed 147.9m
+[206/250] seg02713 r1 art46 text:3calls graph:6calls | elapsed 148.6m
+[207/250] seg02290 r1 art46 text:7calls graph:3calls | elapsed 149.1m
+[208/250] seg03512 r1 art46 text:5calls graph:3calls | elapsed 149.8m
+[209/250] seg05674 r1 art46 text:7calls graph:3calls | elapsed 150.4m
+[210/250] seg02572 r1 art46 text:3calls graph:3calls | elapsed 150.9m
+[211/250] seg06238 r1 art46 text:7calls graph:3calls | elapsed 151.5m
+[212/250] seg06520 r1 art46 text:3calls graph:3calls | elapsed 152.0m
+[213/250] seg05157 r1 art46 text:3calls graph:3calls | elapsed 152.5m
+[214/250] seg04311 r1 art46 text:4calls graph:3calls | elapsed 153.1m
+[215/250] seg02196 r1 art46 text:3calls graph:3calls | elapsed 153.6m
+[216/250] seg01350 r1 art46 text:3calls graph:3calls | elapsed 154.0m
+[217/250] seg05298 r1 art46 text:4calls graph:3calls | elapsed 154.7m
+[218/250] seg05439 r1 art46 text:7calls graph:3calls | elapsed 155.2m
+[219/250] seg06097 r1 art46 text:3calls graph:3calls | elapsed 155.7m
+[220/250] seg03888 r1 art46 text:4calls graph:3calls | elapsed 156.2m
+[221/250] seg00269 r1 art46 text:3calls graph:3calls | elapsed 156.7m
+[222/250] seg05721 r1 art46 text:3calls graph:3calls | elapsed 157.2m
+[223/250] seg02384 r1 art46 text:3calls graph:3calls | elapsed 157.6m
+[224/250] seg06896 r1 art46 text:3calls graph:3calls | elapsed 158.1m
+[225/250] seg01961 r1 art46 text:3calls graph:3calls | elapsed 158.6m
+[226/250] seg06285 r1 art46 text:3calls graph:2calls | elapsed 159.0m
+[227/250] seg08823 r1 art46 text:3calls graph:3calls | elapsed 159.5m
+[228/250] seg04123 r1 art46 text:3calls graph:2calls | elapsed 160.0m
+[229/250] seg02666 r1 art46 text:2calls graph:2calls | elapsed 160.4m
+[230/250] seg05862 r1 art46 text:3calls graph:3calls | elapsed 160.8m
+[231/250] seg02619 r1 art46 text:3calls graph:2calls | elapsed 161.2m
+[232/250] seg06473 r1 art46 text:3calls graph:3calls | elapsed 161.7m
+[233/250] seg06003 r1 art46 text:3calls graph:3calls | elapsed 162.3m
+[234/250] seg03371 r1 art46 text:3calls graph:3calls | elapsed 162.8m
+[235/250] seg06379 r1 art46 text:3calls graph:3calls | elapsed 163.3m
+[236/250] seg08588 r1 art46 text:3calls graph:3calls | elapsed 163.8m
+[237/250] seg05486 r1 art46 text:3calls graph:2calls | elapsed 164.2m
+[238/250] seg02854 r1 art46 text:3calls graph:3calls | elapsed 164.7m
+[239/250] seg07695 r1 art46 text:3calls graph:3calls | elapsed 165.1m
+[240/250] seg00128 r1 art46 text:3calls graph:3calls | elapsed 165.5m
+[241/250] seg01303 r1 art46 text:3calls graph:3calls | elapsed 166.1m
+[242/250] seg01585 r1 art46 text:3calls graph:3calls | elapsed 166.5m
+[243/250] seg04358 r1 art46 text:3calls graph:3calls | elapsed 167.1m
+[244/250] seg03465 r1 art46 text:3calls graph:3calls | elapsed 167.6m
+[245/250] seg03042 r1 art46 text:3calls graph:3calls | elapsed 168.0m
+[246/250] seg07084 r1 art46 text:3calls graph:3calls | elapsed 168.5m
+[247/250] seg04828 r1 art46 text:3calls graph:2calls | elapsed 168.8m
+[248/250] seg02478 r1 art46 text:3calls graph:3calls | elapsed 169.4m
+[249/250] seg03841 r1 art46 text:3calls graph:2calls | elapsed 169.9m
+[250/250] seg05580 r1 art46 text:3calls graph:5calls | elapsed 170.5m
+
+wrote evaluation/study1_2_followup/study.traces.json
+250 units (250 items x 1 repeats) x 2 arms | turn cap hit: 0 | errors: 0 | max prompt_eval_count 5828 of num_ctx 16384

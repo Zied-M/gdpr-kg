@@ -1,0 +1,150 @@
+{
+  "article": 13,
+  "char_length": 3131,
+  "sha256": "f35693c6b088dfbadaa340fd5001c6845343e9a5fdd58e4c94017a5270390db3",
+  "source_id": "cellar",
+  "source_url": "http://publications.europa.eu/resource/celex/32016R0679",
+  "title": "Information to be provided where personal data are collected from the data subject",
+  "units": [
+    {
+      "char_end": 1197,
+      "char_start": 0,
+      "kind": "paragraph",
+      "label": "Article 13(1)",
+      "unit_id": "art13-p1"
+    },
+    {
+      "char_end": 217,
+      "char_start": 0,
+      "kind": "subparagraph",
+      "label": "Article 13(1), subparagraph 1",
+      "unit_id": "art13-p1-sub1"
+    },
+    {
+      "char_end": 335,
+      "char_start": 218,
+      "kind": "point",
+      "label": "Article 13(1)(a)",
+      "unit_id": "art13-p1-a"
+    },
+    {
+      "char_end": 409,
+      "char_start": 336,
+      "kind": "point",
+      "label": "Article 13(1)(b)",
+      "unit_id": "art13-p1-b"
+    },
+    {
+      "char_end": 532,
+      "char_start": 410,
+      "kind": "point",
+      "label": "Article 13(1)(c)",
+      "unit_id": "art13-p1-c"
+    },
+    {
+      "char_end": 668,
+      "char_start": 533,
+      "kind": "point",
+      "label": "Article 13(1)(d)",
+      "unit_id": "art13-p1-d"
+    },
+    {
+      "char_end": 745,
+      "char_start": 669,
+      "kind": "point",
+      "label": "Article 13(1)(e)",
+      "unit_id": "art13-p1-e"
+    },
+    {
+      "char_end": 1197,
+      "char_start": 746,
+      "kind": "point",
+      "label": "Article 13(1)(f)",
+      "unit_id": "art13-p1-f"
+    },
+    {
+      "char_end": 2689,
+      "char_start": 1198,
+      "kind": "paragraph",
+      "label": "Article 13(2)",
+      "unit_id": "art13-p2"
+    },
+    {
+      "char_end": 1443,
+      "char_start": 1198,
+      "kind": "subparagraph",
+      "label": "Article 13(2), subparagraph 1",
+      "unit_id": "art13-p2-sub1"
+    },
+    {
+      "char_end": 1574,
+      "char_start": 1444,
+      "kind": "point",
+      "label": "Article 13(2)(a)",
+      "unit_id": "art13-p2-a"
+    },
+    {
+      "char_end": 1818,
+      "char_start": 1575,
+      "kind": "point",
+      "label": "Article 13(2)(b)",
+      "unit_id": "art13-p2-b"
+    },
+    {
+      "char_end": 2058,
+      "char_start": 1819,
+      "kind": "point",
+      "label": "Article 13(2)(c)",
+      "unit_id": "art13-p2-c"
+    },
+    {
+      "char_end": 2123,
+      "char_start": 2059,
+      "kind": "point",
+      "label": "Article 13(2)(d)",
+      "unit_id": "art13-p2-d"
+    },
+    {
+      "char_end": 2404,
+      "char_start": 2124,
+      "kind": "point",
+      "label": "Article 13(2)(e)",
+      "unit_id": "art13-p2-e"
+    },
+    {
+      "char_end": 2689,
+      "char_start": 2405,
+      "kind": "point",
+      "label": "Article 13(2)(f)",
+      "unit_id": "art13-p2-f"
+    },
+    {
+      "char_end": 3023,
+      "char_start": 2690,
+      "kind": "subparagraph",
+      "label": "Article 13(3), subparagraph 1",
+      "unit_id": "art13-p3-sub1"
+    },
+    {
+      "char_end": 3023,
+      "char_start": 2690,
+      "kind": "paragraph",
+      "label": "Article 13(3)",
+      "unit_id": "art13-p3"
+    },
+    {
+      "char_end": 3131,
+      "char_start": 3024,
+      "kind": "subparagraph",
+      "label": "Article 13(4), subparagraph 1",
+      "unit_id": "art13-p4-sub1"
+    },
+    {
+      "char_end": 3131,
+      "char_start": 3024,
+      "kind": "paragraph",
+      "label": "Article 13(4)",
+      "unit_id": "art13-p4"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Pinned: the materialiser and the Turtle parser affect the reported row counts.
+rdflib==7.6.0
+owlrl==7.6.2
+pyshacl==0.40.1
+owlready2==0.51      # HermiT for verify.py --reasoner; needs a Java runtime
+matplotlib==3.10.0   # only for evaluation/study3_full_article/plot_trace.py

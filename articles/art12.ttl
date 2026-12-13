@@ -1,0 +1,287 @@
+@prefix gdprkg:  <https://w3id.org/gdprkg#> .
+@prefix ex:      <https://w3id.org/gdprkg/data#> .
+@prefix eli:     <http://data.europa.eu/eli/ontology#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix oa:      <http://www.w3.org/ns/oa#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/gdprkg/data/art12>
+    a owl:Ontology ;
+    rdfs:label "GDPR Article 12 instance graph (ABox)"@en ;
+    owl:versionInfo "0.1.0 (draft; reviewStatus=draft on every primary normative unit)" ;
+    rdfs:comment "Instantiation of GDPR Article 12 against the gdprkg TBox. Controller-borne Obligations and controller-held Permissions, each grounded in its Paragraph or Point, with one shared ProvenanceRecord. Shared Condition nodes: the three obl-12-4-* duties share one no-action Condition; perm-12-5-a/b share one manifestly-unfounded-or-excessive Condition. Cross-references point to in-scope articles directly and to ReferencedProvision placeholders otherwise."@en ;
+    owl:imports <https://w3id.org/gdprkg> .
+
+ex:gdpr a gdprkg:Regulation ;
+    rdfs:label "Regulation (EU) 2016/679 (GDPR)"@en ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/oj> ;
+    gdprkg:hasArticle ex:art12 .
+
+ex:art12 a gdprkg:Article ;
+    rdfs:label "Article 12"@en ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/art_12> ;
+    gdprkg:workingTextSource "https://gdpr-info.eu/art-12-gdpr/"^^xsd:anyURI ;
+    gdprkg:hasParagraph ex:art12-p1 , ex:art12-p2 , ex:art12-p3 , ex:art12-p4 ,
+                        ex:art12-p5 , ex:art12-p6 , ex:art12-p7 , ex:art12-p8 .
+
+ex:art12-p1 a gdprkg:Paragraph ; rdfs:label "Article 12(1)"@en ;
+    oa:start 0 ;
+    oa:end   640 .
+
+ex:art12-p2 a gdprkg:Paragraph ; rdfs:label "Article 12(2)"@en ;
+    oa:start 641 ;
+    oa:end   1005 .
+
+ex:art12-p3 a gdprkg:Paragraph ; rdfs:label "Article 12(3)"@en ;
+    oa:start 1006 ;
+    oa:end   1670 .
+
+ex:art12-p4 a gdprkg:Paragraph ; rdfs:label "Article 12(4)"@en ;
+    oa:start 1671 ;
+    oa:end   2011 .
+
+ex:art12-p5 a gdprkg:Paragraph ; rdfs:label "Article 12(5)"@en ;
+    oa:start 2012 ;
+    oa:end   2629 ;
+    gdprkg:hasPoint ex:art12-p5-a , ex:art12-p5-b .
+
+ex:art12-p5-a a gdprkg:Point ; rdfs:label "Article 12(5)(a)"@en ;
+    oa:start 2324 ;
+    oa:end   2477 .
+ex:art12-p5-b a gdprkg:Point ; rdfs:label "Article 12(5)(b)"@en ;
+    oa:start 2478 ;
+    oa:end   2511 .
+
+ex:art12-p6 a gdprkg:Paragraph ; rdfs:label "Article 12(6)"@en ;
+    oa:start 2630 ;
+    oa:end   2929 .
+
+ex:art12-p7 a gdprkg:Paragraph ; rdfs:label "Article 12(7)"@en ;
+    oa:start 2930 ;
+    oa:end   3272 .
+
+ex:art12-p8 a gdprkg:Paragraph ; rdfs:label "Article 12(8)"@en ;
+    oa:start 3273 ;
+    oa:end   3492 ;
+    rdfs:seeAlso ex:ref-art92 .
+
+ex:ref-art11 a gdprkg:ReferencedProvision ; rdfs:label "Article 11 (referenced, out of scope)"@en .
+
+ex:ref-art15 a gdprkg:ReferencedProvision ; rdfs:label "Article 15 (referenced, out of scope)"@en .
+ex:ref-art16 a gdprkg:ReferencedProvision ; rdfs:label "Article 16 (referenced, out of scope)"@en .
+ex:ref-art17 a gdprkg:ReferencedProvision ; rdfs:label "Article 17 (referenced, out of scope)"@en .
+ex:ref-art18 a gdprkg:ReferencedProvision ; rdfs:label "Article 18 (referenced, out of scope)"@en .
+ex:ref-art19 a gdprkg:ReferencedProvision ; rdfs:label "Article 19 (referenced, out of scope)"@en .
+ex:ref-art20 a gdprkg:ReferencedProvision ; rdfs:label "Article 20 (referenced, out of scope)"@en .
+ex:ref-art21 a gdprkg:ReferencedProvision ; rdfs:label "Article 21 (referenced, out of scope)"@en .
+
+ex:ref-art34 a gdprkg:ReferencedProvision ; rdfs:label "Article 34 (referenced, out of scope)"@en .
+ex:ref-art92 a gdprkg:ReferencedProvision ; rdfs:label "Article 92 (delegated acts; referenced, out of scope)"@en .
+
+ex:actor-controller a gdprkg:Controller .
+ex:actor-supervisory-authority a gdprkg:Actor_SupervisoryAuthority .
+
+ex:prov-art12 a gdprkg:ProvenanceRecord ; rdfs:label "Provenance: Art-12 initial mapping (draft)"@en ;
+    prov:wasGeneratedBy ex:act-art12-mapping ;
+    prov:wasAttributedTo ex:modeller .
+ex:act-art12-mapping a gdprkg:MappingReviewActivity ; rdfs:label "Art-12 extraction/mapping activity"@en ;
+    prov:wasAssociatedWith ex:modeller .
+ex:modeller a gdprkg:Reviewer ; rdfs:label "Knowledge-graph modeller (pending legal review)"@en .
+
+ex:cond-12-1-oral-request-identity-proven a gdprkg:Condition ;
+    rdfs:label "the data subject requests that the information be provided orally AND the identity of the data subject is proven by other means (Art 12(1) s3)"@en ;
+    gdprkg:groundedIn ex:art12-p1 .
+
+ex:cond-12-2-art11-2-case a gdprkg:Condition ;
+    rdfs:label "the case is one referred to in Article 11(2) (Art 12(2) s2)"@en ;
+    gdprkg:groundedIn ex:art12-p2 ;
+    gdprkg:referencesProvision ex:ref-art11 .
+
+ex:exc-12-2-cannot-identify a gdprkg:Exception ;
+    rdfs:label "the controller demonstrates that it is not in a position to identify the data subject (Art 12(2) s2)"@en ;
+    gdprkg:groundedIn ex:art12-p2 .
+
+ex:cond-12-3-extension-taken a gdprkg:Condition ;
+    rdfs:label "the one-month response period has been extended (an Art 12(3) s2 extension has been taken)"@en ;
+    gdprkg:groundedIn ex:art12-p3 .
+
+ex:cond-12-3-extension-necessary a gdprkg:Condition ;
+    rdfs:label "an extension is necessary, taking into account the complexity and number of the requests (Art 12(3) s2)"@en ;
+    gdprkg:groundedIn ex:art12-p3 .
+
+ex:cond-12-3-electronic-request a gdprkg:Condition ;
+    rdfs:label "the data subject makes the request by electronic form means (Art 12(3) s4)"@en ;
+    gdprkg:groundedIn ex:art12-p3 .
+
+ex:exc-12-3-otherwise-requested a gdprkg:Exception ;
+    rdfs:label "the data subject requests otherwise (Art 12(3) s4 'unless otherwise requested by the data subject')"@en ;
+    gdprkg:groundedIn ex:art12-p3 .
+
+ex:cond-12-4-no-action a gdprkg:Condition ;
+    rdfs:label "the controller does not take action on the request of the data subject (Art 12(4))"@en ;
+    gdprkg:groundedIn ex:art12-p4 .
+
+ex:cond-12-5-unfounded-excessive a gdprkg:Condition ;
+    rdfs:label "requests from a data subject are manifestly unfounded or excessive, in particular because of their repetitive character (Art 12(5) s2)"@en ;
+    gdprkg:groundedIn ex:art12-p5 .
+
+ex:cond-12-6-identity-doubts a gdprkg:Condition ;
+    rdfs:label "the controller has reasonable doubts concerning the identity of the natural person making the Arts 15-21 request (Art 12(6))"@en ;
+    gdprkg:groundedIn ex:art12-p6 .
+
+ex:cond-12-7-icons-electronic a gdprkg:Condition ;
+    rdfs:label "the icons are presented electronically (Art 12(7) s2)"@en ;
+    gdprkg:groundedIn ex:art12-p7 .
+
+ex:obl-12-1-form a gdprkg:Obligation ;
+    rdfs:label "Provide the Arts-13/14 information and Arts-15-22/34 communications in a concise, transparent, intelligible and easily accessible form, using clear and plain language, in particular for any information addressed specifically to a child"@en ;
+    gdprkg:groundedIn ex:art12-p1 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:referencesProvision ex:art13 , ex:art14 ,
+        ex:ref-art15 , ex:ref-art16 , ex:ref-art17 , ex:ref-art18 ,
+        ex:ref-art19 , ex:ref-art20 , ex:ref-art21 , ex:ref-art22 , ex:ref-art34 ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-1-medium a gdprkg:Obligation ;
+    rdfs:label "Provide the information in writing, or by other means, including, where appropriate, by electronic means (12E(i): sentence-level unit)"@en ;
+    gdprkg:groundedIn ex:art12-p1 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-2-facilitate a gdprkg:Obligation ;
+    rdfs:label "Facilitate the exercise of data subject rights under Articles 15 to 22"@en ;
+    gdprkg:groundedIn ex:art12-p2 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:referencesProvision ex:ref-art15 , ex:ref-art16 , ex:ref-art17 , ex:ref-art18 ,
+        ex:ref-art19 , ex:ref-art20 , ex:ref-art21 , ex:ref-art22 ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-2-no-refusal a gdprkg:Obligation ;
+    rdfs:label "Not refuse to act on the data subject's request to exercise his or her Arts-15-22 rights, in the cases referred to in Article 11(2)"@en ;
+    gdprkg:groundedIn ex:art12-p2 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-2-art11-2-case ;
+    gdprkg:hasException ex:exc-12-2-cannot-identify ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-3-respond a gdprkg:Obligation ;
+    rdfs:label "Provide information on action taken on an Arts-15-22 request without undue delay"@en ;
+    gdprkg:groundedIn ex:art12-p3 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:hasTimeLimit "within one month of receipt of the request" ;
+    gdprkg:referencesProvision ex:ref-art15 , ex:ref-art16 , ex:ref-art17 , ex:ref-art18 ,
+        ex:ref-art19 , ex:ref-art20 , ex:ref-art21 , ex:ref-art22 ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-3-notify-extension a gdprkg:Obligation ;
+    rdfs:label "Inform the data subject of any extension of the response period, together with the reasons for the delay"@en ;
+    gdprkg:groundedIn ex:art12-p3 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-3-extension-taken ;
+    gdprkg:hasTimeLimit "within one month of receipt of the request" ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-3-electronic a gdprkg:Obligation ;
+    rdfs:label "Provide the information by electronic means where possible (electronic-form requests)"@en ;
+    gdprkg:groundedIn ex:art12-p3 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-3-electronic-request ;
+    gdprkg:hasException ex:exc-12-3-otherwise-requested ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-4-reasons a gdprkg:Obligation ;
+    rdfs:label "Inform the data subject of the reasons for not taking action on the request"@en ;
+    gdprkg:groundedIn ex:art12-p4 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-4-no-action ;
+    gdprkg:hasTimeLimit "without delay and at the latest within one month of receipt of the request" ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-4-complaint a gdprkg:Obligation ;
+    rdfs:label "Inform the data subject of the possibility of lodging a complaint with a supervisory authority"@en ;
+    gdprkg:groundedIn ex:art12-p4 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:referencesActor ex:actor-supervisory-authority ;
+    gdprkg:appliesIf ex:cond-12-4-no-action ;
+    gdprkg:hasTimeLimit "without delay and at the latest within one month of receipt of the request" ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-4-remedy a gdprkg:Obligation ;
+    rdfs:label "Inform the data subject of the possibility of seeking a judicial remedy"@en ;
+    gdprkg:groundedIn ex:art12-p4 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-4-no-action ;
+    gdprkg:hasTimeLimit "without delay and at the latest within one month of receipt of the request" ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-5-free a gdprkg:Obligation ;
+    rdfs:label "Provide the Arts-13/14 information and any Arts-15-22/34 communication and actions free of charge"@en ;
+    gdprkg:groundedIn ex:art12-p5 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:referencesProvision ex:art13 , ex:art14 ,
+        ex:ref-art15 , ex:ref-art16 , ex:ref-art17 , ex:ref-art18 ,
+        ex:ref-art19 , ex:ref-art20 , ex:ref-art21 , ex:ref-art22 , ex:ref-art34 ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-5-burden a gdprkg:Obligation ;
+    rdfs:label "Bear the burden of demonstrating the manifestly unfounded or excessive character of the request (12C: plain Obligation, content as legal text; NO EvidentialObligation, NO Evidence/ComplianceAssessment wiring)"@en ;
+    gdprkg:groundedIn ex:art12-p5 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-12-7-machine-readable a gdprkg:Obligation ;
+    rdfs:label "Ensure that icons presented electronically are machine-readable"@en ;
+    gdprkg:groundedIn ex:art12-p7 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-7-icons-electronic ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:perm-12-1-oral a gdprkg:Permission ;
+    rdfs:label "May provide the information orally, when requested by the data subject, provided the identity of the data subject is proven by other means"@en ;
+    gdprkg:groundedIn ex:art12-p1 ;
+    gdprkg:grantsPermissionTo ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-1-oral-request-identity-proven ;
+
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:perm-12-3-extend a gdprkg:Permission ;
+    rdfs:label "May extend the one-month response period by two further months where necessary (12B: extension = this Permission + obl-12-3-notify-extension; NO structured-duration machinery)"@en ;
+    gdprkg:groundedIn ex:art12-p3 ;
+    gdprkg:grantsPermissionTo ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-3-extension-necessary ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:perm-12-5-a-fee a gdprkg:Permission ;
+    rdfs:label "May charge a reasonable fee taking into account the administrative costs of providing the information or communication or taking the action requested"@en ;
+    gdprkg:groundedIn ex:art12-p5-a ;
+    gdprkg:grantsPermissionTo ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-5-unfounded-excessive ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:perm-12-5-b-refuse a gdprkg:Permission ;
+    rdfs:label "May refuse to act on the request"@en ;
+    gdprkg:groundedIn ex:art12-p5-b ;
+    gdprkg:grantsPermissionTo ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-5-unfounded-excessive ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:perm-12-6-verify a gdprkg:Permission ;
+    rdfs:label "May request the provision of additional information necessary to confirm the identity of the data subject (without prejudice to Article 11)"@en ;
+    gdprkg:groundedIn ex:art12-p6 ;
+    gdprkg:grantsPermissionTo ex:actor-controller ;
+    gdprkg:appliesIf ex:cond-12-6-identity-doubts ;
+    gdprkg:referencesProvision ex:ref-art15 , ex:ref-art16 , ex:ref-art17 , ex:ref-art18 ,
+        ex:ref-art19 , ex:ref-art20 , ex:ref-art21 ,
+        ex:ref-art11 ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .
+
+ex:perm-12-7-icons a gdprkg:Permission ;
+    rdfs:label "May provide the Arts-13/14 information in combination with standardised icons giving a meaningful overview of the intended processing"@en ;
+    gdprkg:groundedIn ex:art12-p7 ;
+    gdprkg:grantsPermissionTo ex:actor-controller ;
+    gdprkg:referencesProvision ex:art13 , ex:art14 ;
+    gdprkg:hasProvenance ex:prov-art12 ; gdprkg:reviewStatus "draft" .

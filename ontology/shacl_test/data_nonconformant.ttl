@@ -1,0 +1,40 @@
+@prefix gdprkg: <https://w3id.org/gdprkg#> .
+@prefix ex:     <https://w3id.org/gdprkg/test#> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+ex:art7    a gdprkg:Article ; gdprkg:hasParagraph ex:art7-p3 .
+ex:art7-p3 a gdprkg:Paragraph .
+ex:reviewer1  a gdprkg:Reviewer .
+ex:act1    a gdprkg:MappingReviewActivity ; prov:wasAssociatedWith ex:reviewer1 .
+ex:prov1   a gdprkg:ProvenanceRecord ;
+           prov:wasGeneratedBy ex:act1 ; prov:wasAttributedTo ex:reviewer1 .
+ex:ds1     a gdprkg:DataSubject .
+
+ex:obl-orphan a gdprkg:Obligation ;
+    gdprkg:reviewStatus "banana" .
+
+ex:right-noholder a gdprkg:Right ;
+    gdprkg:groundedIn ex:art7-p3 ;
+    gdprkg:hasProvenance ex:prov1 ;
+    gdprkg:reviewStatus "draft" .
+
+ex:prov-broken a gdprkg:ProvenanceRecord ;
+    prov:wasGeneratedBy ex:act1 .
+
+ex:art22-ref a gdprkg:ReferencedProvision .
+ex:obl-outofscope a gdprkg:Obligation ;
+    gdprkg:groundedIn ex:art22-ref ;
+    gdprkg:imposesObligationOn ex:ctrlX ;
+    gdprkg:hasProvenance ex:prov1 ;
+    gdprkg:reviewStatus "draft" .
+ex:ctrlX a gdprkg:Controller .
+
+ex:node-conflated a gdprkg:Obligation ;
+    gdprkg:groundedIn ex:art7-p3 ;
+    gdprkg:imposesObligationOn ex:ctrlX ;
+    gdprkg:grantsRightTo ex:ds1 ;
+    gdprkg:hasProvenance ex:prov1 ;
+    gdprkg:reviewStatus "approved" .

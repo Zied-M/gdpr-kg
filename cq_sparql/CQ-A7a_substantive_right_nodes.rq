@@ -1,0 +1,9 @@
+# CQ-A7a: Does Article 13 create substantive Right nodes, or only duties to inform about rights?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+SELECT (COUNT(?r) AS ?substantive_rights)
+WHERE {
+  ?r a gdprkg:Right ; gdprkg:groundedIn ?p .
+  ?p rdfs:label ?l .
+  FILTER(CONTAINS(STR(?l), "13"))
+}

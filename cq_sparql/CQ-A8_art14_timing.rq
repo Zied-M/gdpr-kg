@@ -1,0 +1,24 @@
+# CQ-A8: Within what time limits, and on which triggering events, must Article 14 information be provided?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+PREFIX ex:     <https://w3id.org/gdprkg/data#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?obligation ?kind (STR(?timing) AS ?when)
+WHERE {
+  ?obligation a gdprkg:Obligation ;
+              gdprkg:groundedIn ?point .
+  ?para gdprkg:hasPoint ?point .
+  ex:art14 gdprkg:hasParagraph ?para .
+  {
+    ?obligation gdprkg:hasTimeLimit ?timing .
+    BIND("fixed-deadline (14(3)(a))" AS ?kind)
+  }
+  UNION
+  {
+    ?obligation gdprkg:appliesIf ?trigger .
+    ?trigger gdprkg:groundedIn ?triggerPoint ;
+             rdfs:label ?timing .
+    ex:art14-p3 gdprkg:hasPoint ?triggerPoint .
+    BIND("event-trigger (14(3)(b)/(c))" AS ?kind)
+  }
+}
+ORDER BY ?kind ?obligation

@@ -1,0 +1,143 @@
+{
+  "article": 12,
+  "char_length": 3492,
+  "sha256": "f279dfb165812ff0e303d6b4fe684a1cefb437692e3ebc2f6503691591c96662",
+  "source_id": "cellar",
+  "source_url": "http://publications.europa.eu/resource/celex/32016R0679",
+  "title": "Transparent information, communication and modalities for the exercise of the rights of the data subject",
+  "units": [
+    {
+      "char_end": 640,
+      "char_start": 0,
+      "kind": "subparagraph",
+      "label": "Article 12(1), subparagraph 1",
+      "unit_id": "art12-p1-sub1"
+    },
+    {
+      "char_end": 640,
+      "char_start": 0,
+      "kind": "paragraph",
+      "label": "Article 12(1)",
+      "unit_id": "art12-p1"
+    },
+    {
+      "char_end": 1005,
+      "char_start": 641,
+      "kind": "subparagraph",
+      "label": "Article 12(2), subparagraph 1",
+      "unit_id": "art12-p2-sub1"
+    },
+    {
+      "char_end": 1005,
+      "char_start": 641,
+      "kind": "paragraph",
+      "label": "Article 12(2)",
+      "unit_id": "art12-p2"
+    },
+    {
+      "char_end": 1670,
+      "char_start": 1006,
+      "kind": "subparagraph",
+      "label": "Article 12(3), subparagraph 1",
+      "unit_id": "art12-p3-sub1"
+    },
+    {
+      "char_end": 1670,
+      "char_start": 1006,
+      "kind": "paragraph",
+      "label": "Article 12(3)",
+      "unit_id": "art12-p3"
+    },
+    {
+      "char_end": 2011,
+      "char_start": 1671,
+      "kind": "subparagraph",
+      "label": "Article 12(4), subparagraph 1",
+      "unit_id": "art12-p4-sub1"
+    },
+    {
+      "char_end": 2011,
+      "char_start": 1671,
+      "kind": "paragraph",
+      "label": "Article 12(4)",
+      "unit_id": "art12-p4"
+    },
+    {
+      "char_end": 2629,
+      "char_start": 2012,
+      "kind": "paragraph",
+      "label": "Article 12(5)",
+      "unit_id": "art12-p5"
+    },
+    {
+      "char_end": 2323,
+      "char_start": 2012,
+      "kind": "subparagraph",
+      "label": "Article 12(5), subparagraph 1",
+      "unit_id": "art12-p5-sub1"
+    },
+    {
+      "char_end": 2477,
+      "char_start": 2324,
+      "kind": "point",
+      "label": "Article 12(5)(a)",
+      "unit_id": "art12-p5-a"
+    },
+    {
+      "char_end": 2511,
+      "char_start": 2478,
+      "kind": "point",
+      "label": "Article 12(5)(b)",
+      "unit_id": "art12-p5-b"
+    },
+    {
+      "char_end": 2629,
+      "char_start": 2512,
+      "kind": "subparagraph",
+      "label": "Article 12(5), subparagraph 2",
+      "unit_id": "art12-p5-sub2"
+    },
+    {
+      "char_end": 2929,
+      "char_start": 2630,
+      "kind": "subparagraph",
+      "label": "Article 12(6), subparagraph 1",
+      "unit_id": "art12-p6-sub1"
+    },
+    {
+      "char_end": 2929,
+      "char_start": 2630,
+      "kind": "paragraph",
+      "label": "Article 12(6)",
+      "unit_id": "art12-p6"
+    },
+    {
+      "char_end": 3272,
+      "char_start": 2930,
+      "kind": "subparagraph",
+      "label": "Article 12(7), subparagraph 1",
+      "unit_id": "art12-p7-sub1"
+    },
+    {
+      "char_end": 3272,
+      "char_start": 2930,
+      "kind": "paragraph",
+      "label": "Article 12(7)",
+      "unit_id": "art12-p7"
+    },
+    {
+      "char_end": 3492,
+      "char_start": 3273,
+      "kind": "subparagraph",
+      "label": "Article 12(8), subparagraph 1",
+      "unit_id": "art12-p8-sub1"
+    },
+    {
+      "char_end": 3492,
+      "char_start": 3273,
+      "kind": "paragraph",
+      "label": "Article 12(8)",
+      "unit_id": "art12-p8"
+    }
+  ]
+}

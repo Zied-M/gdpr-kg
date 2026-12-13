@@ -1,0 +1,9 @@
+# CQ-B2: Under what conditions is each lawful basis available?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+SELECT ?basis ?condition ?condProvision
+WHERE {
+  ?basis a gdprkg:LegalBasis ;
+         gdprkg:appliesIf ?condition .
+  ?condition gdprkg:groundedIn ?condProvision .
+}
+ORDER BY ?basis

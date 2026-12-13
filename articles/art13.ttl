@@ -1,0 +1,382 @@
+@prefix gdprkg:  <https://w3id.org/gdprkg#> .
+@prefix ex:      <https://w3id.org/gdprkg/data#> .
+@prefix eli:     <http://data.europa.eu/eli/ontology#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix oa:      <http://www.w3.org/ns/oa#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/gdprkg/data/art13>
+    a owl:Ontology ;
+    rdfs:label "GDPR Article 13 instance graph (ABox)"@en ;
+    owl:versionInfo "0.1.0 (draft; reviewStatus=draft on every primary normative unit)" ;
+    rdfs:comment "Instantiation of GDPR Article 13 against the gdprkg TBox. Point-level Obligations (bundled enumerations split one Obligation per item), their Conditions, and the shared Article 13(4) Exception, with one shared ProvenanceRecord. Domain concepts are the canonical ex:concept-* nodes shared across articles; the 13(1)(f) transfer destination is distinct from the 13(1)(e) recipient; each obligation is linked to the data subject through disclosedToDataSubject."@en ;
+    owl:imports <https://w3id.org/gdprkg> .
+
+ex:gdpr a gdprkg:Regulation ;
+    rdfs:label "Regulation (EU) 2016/679 (GDPR)"@en ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/oj> ;
+    gdprkg:hasArticle ex:art13 .
+
+ex:art13 a gdprkg:Article ;
+    rdfs:label "Article 13"@en ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/art_13> ;
+    gdprkg:workingTextSource "https://gdpr-info.eu/art-13-gdpr/"^^xsd:anyURI ;
+    gdprkg:hasParagraph ex:art13-p1 , ex:art13-p2 , ex:art13-p3 , ex:art13-p4 .
+
+ex:art13-p1 a gdprkg:Paragraph ; rdfs:label "Article 13(1)"@en ;
+    oa:start 0 ;
+    oa:end   1197 ;
+    gdprkg:hasPoint ex:art13-p1-a , ex:art13-p1-b , ex:art13-p1-c , ex:art13-p1-d , ex:art13-p1-e , ex:art13-p1-f .
+
+ex:art13-p1-a a gdprkg:Point ; rdfs:label "Article 13(1)(a)"@en ;
+    oa:start 218 ;
+    oa:end   335 .
+ex:art13-p1-b a gdprkg:Point ; rdfs:label "Article 13(1)(b)"@en ;
+    oa:start 336 ;
+    oa:end   409 .
+ex:art13-p1-c a gdprkg:Point ; rdfs:label "Article 13(1)(c)"@en ;
+    oa:start 410 ;
+    oa:end   532 .
+ex:art13-p1-d a gdprkg:Point ; rdfs:label "Article 13(1)(d)"@en ;
+    oa:start 533 ;
+    oa:end   668 .
+ex:art13-p1-e a gdprkg:Point ; rdfs:label "Article 13(1)(e)"@en ;
+    oa:start 669 ;
+    oa:end   745 .
+ex:art13-p1-f a gdprkg:Point ; rdfs:label "Article 13(1)(f)"@en ;
+    oa:start 746 ;
+    oa:end   1197 .
+
+ex:art13-p2 a gdprkg:Paragraph ; rdfs:label "Article 13(2)"@en ;
+    oa:start 1198 ;
+    oa:end   2689 ;
+    gdprkg:hasPoint ex:art13-p2-a , ex:art13-p2-b , ex:art13-p2-c , ex:art13-p2-d , ex:art13-p2-e , ex:art13-p2-f .
+
+ex:art13-p2-a a gdprkg:Point ; rdfs:label "Article 13(2)(a)"@en ;
+    oa:start 1444 ;
+    oa:end   1574 .
+ex:art13-p2-b a gdprkg:Point ; rdfs:label "Article 13(2)(b)"@en ;
+    oa:start 1575 ;
+    oa:end   1818 .
+ex:art13-p2-c a gdprkg:Point ; rdfs:label "Article 13(2)(c)"@en ;
+    oa:start 1819 ;
+    oa:end   2058 .
+ex:art13-p2-d a gdprkg:Point ; rdfs:label "Article 13(2)(d)"@en ;
+    oa:start 2059 ;
+    oa:end   2123 .
+ex:art13-p2-e a gdprkg:Point ; rdfs:label "Article 13(2)(e)"@en ;
+    oa:start 2124 ;
+    oa:end   2404 .
+ex:art13-p2-f a gdprkg:Point ; rdfs:label "Article 13(2)(f)"@en ;
+    oa:start 2405 ;
+    oa:end   2689 .
+
+ex:art13-p3 a gdprkg:Paragraph ; rdfs:label "Article 13(3)"@en ;
+    oa:start 2690 ;
+    oa:end   3023 .
+ex:art13-p4 a gdprkg:Paragraph ; rdfs:label "Article 13(4)"@en ;
+    oa:start 3024 ;
+    oa:end   3131 .
+
+ex:ref-art9-2-a a gdprkg:ReferencedProvision ; rdfs:label "Article 9(2)(a) (referenced, out of scope)"@en .
+ex:ref-art22    a gdprkg:ReferencedProvision ; rdfs:label "Article 22 (referenced, out of scope)"@en .
+
+ex:ref-art47    a gdprkg:ReferencedProvision ; rdfs:label "Article 47 (referenced, out of scope)"@en .
+ex:ref-art49    a gdprkg:ReferencedProvision ; rdfs:label "Article 49(1) 2nd subpara (referenced, out of scope)"@en .
+
+ex:actor-controller a gdprkg:Controller ; rdfs:label "Controller (Art 13)"@en .
+ex:actor-controller-representative a gdprkg:Actor_ControllerRepresentative ; rdfs:label "Controller's representative"@en .
+ex:actor-dpo a gdprkg:Actor_DataProtectionOfficer ; rdfs:label "Data protection officer"@en .
+ex:actor-supervisory-authority a gdprkg:Actor_SupervisoryAuthority ; rdfs:label "Supervisory authority"@en .
+ex:actor-data-subject a gdprkg:DataSubject ; rdfs:label "Data subject"@en .
+
+ex:proc-art13 a gdprkg:ProcessingActivity ; rdfs:label "Processing activity governed by Art 13"@en ;
+    gdprkg:hasPurpose ex:concept-purpose ;
+    gdprkg:hasRetentionPeriod ex:concept-retention .
+ex:concept-purpose   a gdprkg:Purpose ; rdfs:label "Purpose of the processing (Art 13(1)(c))"@en .
+ex:concept-retention a gdprkg:RetentionPeriod ; rdfs:label "Storage period (Art 13(2)(a))"@en .
+
+ex:concept-transfer  a gdprkg:Transfer ; rdfs:label "Transfer to third country/international org (Art 13(1)(f))"@en ;
+    gdprkg:requiresSafeguard ex:concept-safeguard ;
+    gdprkg:transferredTo ex:concept-third-country .
+ex:concept-safeguard a gdprkg:Safeguard ; rdfs:label "Appropriate/suitable safeguards (Art 13(1)(f))"@en .
+
+ex:concept-recipient a gdprkg:Recipient ; rdfs:label "Recipient / category of recipients (Art 13(1)(e))"@en .
+
+ex:concept-third-country a gdprkg:TransferDestination ; rdfs:label "Third country / international organisation (transfer destination, Art 13(1)(f))"@en .
+
+ex:prov-art13 a gdprkg:ProvenanceRecord ; rdfs:label "Provenance: Art-13 initial mapping (draft)"@en ;
+    prov:wasGeneratedBy ex:act-art13-mapping ;
+    prov:wasAttributedTo ex:modeller .
+ex:act-art13-mapping a gdprkg:MappingReviewActivity ; rdfs:label "Art-13 extraction/mapping activity"@en ;
+    prov:wasAssociatedWith ex:modeller .
+ex:modeller a gdprkg:Reviewer ; rdfs:label "Knowledge-graph modeller (pending legal review)"@en .
+
+ex:cond-13-1-at-time-obtained a gdprkg:Condition ; rdfs:label "at the time when personal data are obtained (para 1)"@en ;
+    gdprkg:groundedIn ex:art13-p1 .
+ex:cond-13-2-at-time-obtained a gdprkg:Condition ; rdfs:label "at the time when personal data are obtained (para 2)"@en ;
+    gdprkg:groundedIn ex:art13-p2 .
+
+ex:cond-13-1-a-representative-applicable a gdprkg:Condition ; rdfs:label "where applicable (a representative exists)"@en ;
+    gdprkg:groundedIn ex:art13-p1-a .
+ex:cond-13-1-b-dpo-applicable a gdprkg:Condition ; rdfs:label "where applicable (a DPO exists)"@en ;
+    gdprkg:groundedIn ex:art13-p1-b .
+ex:cond-13-1-d-based-on-li a gdprkg:Condition ; rdfs:label "processing is based on point (f) of Article 6(1)"@en ;
+    gdprkg:groundedIn ex:art13-p1-d ;
+    gdprkg:referencesProvision ex:art6-p1-f ;
+
+    gdprkg:reliesOnLegalBasis ex:basis-legitimate-interests .
+
+ex:cond-13-1-e-recipients-exist a gdprkg:Condition ; rdfs:label "recipients exist (if any)"@en ;
+    gdprkg:groundedIn ex:art13-p1-e .
+ex:cond-13-1-f-transfer-intended a gdprkg:Condition ; rdfs:label "controller intends to transfer to a third country/international organisation"@en ;
+    gdprkg:groundedIn ex:art13-p1-f .
+ex:cond-13-1-f-transfer-safeguarded a gdprkg:Condition ; rdfs:label "transfer under Article 46/47 or 49(1) 2nd subparagraph"@en ;
+    gdprkg:groundedIn ex:art13-p1-f ;
+    gdprkg:referencesProvision ex:art46 , ex:ref-art47 , ex:ref-art49 .
+ex:cond-13-2-c-consent-basis a gdprkg:Condition ; rdfs:label "processing based on Article 6(1)(a) or Article 9(2)(a)"@en ;
+    gdprkg:groundedIn ex:art13-p2-c ;
+    gdprkg:referencesProvision ex:art6-p1-a , ex:ref-art9-2-a ;
+
+    gdprkg:reliesOnLegalBasis ex:basis-consent .
+
+ex:cond-13-3-further-processing a gdprkg:Condition ; rdfs:label "controller intends further processing for a new purpose"@en ;
+    gdprkg:groundedIn ex:art13-p3 .
+ex:cond-13-3-prior a gdprkg:Condition ; rdfs:label "prior to that further processing (temporal)"@en ;
+    gdprkg:groundedIn ex:art13-p3 .
+
+ex:cond-collected-from-data-subject a gdprkg:Condition ;
+    rdfs:label "personal data relating to a data subject are collected from the data subject (Art 13(1); the same fact, negated, is the Art 14(1) trigger)"@en ;
+    gdprkg:groundedIn ex:art13-p1 ;
+    gdprkg:referencesProvision ex:art13-p1 , ex:art13-p2 , ex:art13-p3 .
+
+ex:exc-art13-4-already-has-info a gdprkg:Exception ;
+    rdfs:label "Paragraphs 1-3 do not apply where/insofar as the data subject already has the information (Art 13(4))"@en ;
+    gdprkg:groundedIn ex:art13-p4 ;
+    gdprkg:referencesProvision ex:art13-p1 , ex:art13-p2 , ex:art13-p3 .
+
+ex:obl-art13-1-a-controller-identity a gdprkg:Obligation ;
+    rdfs:label "Provide the identity and contact details of the controller"@en ;
+    gdprkg:groundedIn ex:art13-p1-a ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-1-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-1-a-representative-identity a gdprkg:Obligation ;
+    rdfs:label "Provide the identity and contact details of the controller's representative"@en ;
+    gdprkg:groundedIn ex:art13-p1-a ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesActor ex:actor-controller-representative ;
+    gdprkg:appliesIf ex:cond-13-1-at-time-obtained , ex:cond-13-1-a-representative-applicable ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-1-b-dpo-contact a gdprkg:Obligation ;
+    rdfs:label "Provide the contact details of the data protection officer"@en ;
+    gdprkg:groundedIn ex:art13-p1-b ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesActor ex:actor-dpo ;
+    gdprkg:appliesIf ex:cond-13-1-at-time-obtained , ex:cond-13-1-b-dpo-applicable ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-1-c-purposes a gdprkg:Obligation ;
+    rdfs:label "Provide the purposes of the processing"@en ;
+    gdprkg:groundedIn ex:art13-p1-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-purpose ;
+    gdprkg:appliesIf ex:cond-13-1-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-1-c-legal-basis a gdprkg:Obligation ;
+    rdfs:label "Provide the legal basis for the processing"@en ;
+    gdprkg:groundedIn ex:art13-p1-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesProvision ex:art6 ;
+
+    gdprkg:appliesIf ex:cond-13-1-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-1-d-legitimate-interests a gdprkg:Obligation ;
+    rdfs:label "Provide the legitimate interests pursued by the controller or a third party"@en ;
+    gdprkg:groundedIn ex:art13-p1-d ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-1-at-time-obtained , ex:cond-13-1-d-based-on-li ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-1-e-recipients a gdprkg:Obligation ;
+    rdfs:label "Provide the recipients or categories of recipients of the personal data"@en ;
+    gdprkg:groundedIn ex:art13-p1-e ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-recipient ;
+    gdprkg:appliesIf ex:cond-13-1-at-time-obtained , ex:cond-13-1-e-recipients-exist ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-1-f-transfer-fact a gdprkg:Obligation ;
+    rdfs:label "Provide the fact of intended transfer to a third country/international org and the existence/absence of an adequacy decision"@en ;
+    gdprkg:groundedIn ex:art13-p1-f ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-transfer ;
+    gdprkg:appliesIf ex:cond-13-1-at-time-obtained , ex:cond-13-1-f-transfer-intended ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-1-f-transfer-safeguards a gdprkg:Obligation ;
+    rdfs:label "Provide reference to the appropriate/suitable safeguards and the means to obtain a copy"@en ;
+    gdprkg:groundedIn ex:art13-p1-f ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-safeguard ;
+    gdprkg:appliesIf ex:cond-13-1-at-time-obtained , ex:cond-13-1-f-transfer-safeguarded ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-a-storage-period a gdprkg:Obligation ;
+    rdfs:label "Provide the storage period, or the criteria used to determine it"@en ;
+    gdprkg:groundedIn ex:art13-p2-a ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:disclosesConcept ex:concept-retention ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-b-right-access a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right of access (13(2)(b), item 1/6)"@en ;
+    gdprkg:groundedIn ex:art13-p2-b ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-b-right-rectification a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to rectification (13(2)(b), item 2/6)"@en ;
+    gdprkg:groundedIn ex:art13-p2-b ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-b-right-erasure a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to erasure (13(2)(b), item 3/6)"@en ;
+    gdprkg:groundedIn ex:art13-p2-b ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-b-right-restriction a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to restriction of processing (13(2)(b), item 4/6)"@en ;
+    gdprkg:groundedIn ex:art13-p2-b ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-b-right-object a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to object to processing (13(2)(b), item 5/6)"@en ;
+    gdprkg:groundedIn ex:art13-p2-b ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-b-right-portability a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to data portability (13(2)(b), item 6/6)"@en ;
+    gdprkg:groundedIn ex:art13-p2-b ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-c-withdraw-consent a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of the right to withdraw consent at any time"@en ;
+    gdprkg:groundedIn ex:art13-p2-c ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained , ex:cond-13-2-c-consent-basis ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-d-lodge-complaint a gdprkg:Obligation ;
+    rdfs:label "Inform of the right to lodge a complaint with a supervisory authority"@en ;
+    gdprkg:groundedIn ex:art13-p2-d ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesActor ex:actor-supervisory-authority ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-e-statutory-contractual a gdprkg:Obligation ;
+    rdfs:label "Inform whether provision of data is a statutory/contractual requirement, whether the subject is obliged to provide it, and the consequences of failure"@en ;
+    gdprkg:groundedIn ex:art13-p2-e ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-2-f-automated-decision a gdprkg:Obligation ;
+    rdfs:label "Inform of the existence of automated decision-making incl. profiling, with meaningful information about the logic, significance and envisaged consequences"@en ;
+    gdprkg:groundedIn ex:art13-p2-f ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:referencesProvision ex:ref-art22 ;
+    gdprkg:appliesIf ex:cond-13-2-at-time-obtained ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-3-further-processing-info a gdprkg:Obligation ;
+    rdfs:label "Provide information on the new purpose and relevant further information prior to further processing"@en ;
+    gdprkg:groundedIn ex:art13-p3 ;
+    gdprkg:imposesObligationOn ex:actor-controller ;
+    gdprkg:disclosedToDataSubject ex:actor-data-subject ;
+    gdprkg:appliesIf ex:cond-13-3-further-processing , ex:cond-13-3-prior ;
+    gdprkg:hasException ex:exc-art13-4-already-has-info ;
+    gdprkg:hasProvenance ex:prov-art13 ; gdprkg:reviewStatus "draft" .
+
+ex:obl-art13-1-a-controller-identity gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-1-a-representative-identity gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-1-b-dpo-contact gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-1-c-legal-basis gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-1-c-purposes gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-1-d-legitimate-interests gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-1-e-recipients gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-1-f-transfer-fact gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-1-f-transfer-safeguards gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-a-storage-period gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-b-right-access gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-b-right-erasure gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-b-right-object gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-b-right-portability gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-b-right-rectification gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-b-right-restriction gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-c-withdraw-consent gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-d-lodge-complaint gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-e-statutory-contractual gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-2-f-automated-decision gdprkg:appliesIf ex:cond-collected-from-data-subject .
+ex:obl-art13-3-further-processing-info gdprkg:appliesIf ex:cond-collected-from-data-subject .

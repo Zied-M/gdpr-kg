@@ -1,0 +1,23 @@
+# CQ-C6: For any node, what is its provenance and current review status?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+SELECT ?node ?mode ?status ?record ?activity ?agent
+WHERE {
+  {
+
+    ?node gdprkg:reviewStatus ?status ;
+          gdprkg:hasProvenance ?record .
+    BIND("direct" AS ?mode)
+  }
+  UNION
+  {
+    ?node a ?t .
+    FILTER(?t IN (gdprkg:Condition, gdprkg:Exception))
+    ?parent (gdprkg:appliesIf|gdprkg:hasException|gdprkg:notApplicableIf) ?node ;
+            gdprkg:reviewStatus ?status ;
+            gdprkg:hasProvenance ?record .
+    BIND("inherited" AS ?mode)
+  }
+  OPTIONAL { ?record prov:wasGeneratedBy ?activity ; prov:wasAttributedTo ?agent }
+}
+ORDER BY ?mode ?node

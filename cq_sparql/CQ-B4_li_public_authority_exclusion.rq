@@ -1,0 +1,8 @@
+# CQ-B4: Is the legitimate-interests basis excluded for public authorities acting in their tasks, and what does that exclusion attach to?
+PREFIX gdprkg: <https://w3id.org/gdprkg#>
+SELECT ?basis ?exception ?groundedIn
+WHERE {
+  ?basis a gdprkg:LegalBasisLegitimateInterests ;
+         gdprkg:hasException ?exception .
+  ?exception gdprkg:groundedIn ?groundedIn .
+}
